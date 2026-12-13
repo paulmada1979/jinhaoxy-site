@@ -1447,7 +1447,12 @@
     "formReply": "We'll respond within 1 business day.",
     "mapBadge": "Our Factories",
     "mapTitle": "Find us across Asia",
-    "mapDesc": "Production hubs in Vietnam and China — strategically located for global export."
+    "mapDesc": "Production hubs in Vietnam and China — strategically located for global export.",
+    "personBadge": "Your contact person",
+    "personRole": "Marketing Manager",
+    "mobile": "Mobile",
+    "wechat": "WeChat",
+    "whatsappCta": "Chat on WhatsApp"
   },
   "footer": {
     "tagline": "Premium packaging manufacturer in Vietnam & China. Specialists in FSC® certified, sustainable packaging for global export.",

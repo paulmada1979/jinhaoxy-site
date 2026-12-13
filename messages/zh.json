@@ -1447,7 +1447,12 @@
     "formReply": "我们将在1个工作日内回复。",
     "mapBadge": "我们的工厂",
     "mapTitle": "在亚洲各地找到我们",
-    "mapDesc": "越南和中国的生产中心——战略性地选择了全球出口。"
+    "mapDesc": "越南和中国的生产中心——战略性地选择了全球出口。",
+    "personBadge": "您的联系人",
+    "personRole": "市场经理",
+    "mobile": "手机",
+    "wechat": "微信",
+    "whatsappCta": "通过WhatsApp联系"
   },
   "footer": {
     "tagline": "越南和中国的高端包装制造商。FSC®认证的可持续包装专家，面向全球出口。",

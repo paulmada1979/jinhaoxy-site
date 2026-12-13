@@ -1447,7 +1447,12 @@
     "formReply": "Chúng tôi sẽ trả lời trong vòng 1 ngày làm việc.",
     "mapBadge": "Nhà máy của chúng tôi",
     "mapTitle": "Tìm chúng tôi trên khắp châu Á",
-    "mapDesc": "Các trung tâm sản xuất tại Việt Nam và Trung Quốc - có vị trí chiến lược để xuất khẩu toàn cầu."
+    "mapDesc": "Các trung tâm sản xuất tại Việt Nam và Trung Quốc - có vị trí chiến lược để xuất khẩu toàn cầu.",
+    "personBadge": "Người liên hệ của bạn",
+    "personRole": "Giám đốc Marketing",
+    "mobile": "Di động",
+    "wechat": "WeChat",
+    "whatsappCta": "Trò chuyện qua WhatsApp"
   },
   "footer": {
     "tagline": "Nhà sản xuất bao bì cao cấp tại Việt Nam và Trung Quốc. Các chuyên gia về bao bì bền vững, được chứng nhận FSC® để xuất khẩu toàn cầu.",

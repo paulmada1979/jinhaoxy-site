@@ -1,4 +1,5 @@
-import { Mail, Phone, MapPin, Clock } from "lucide-react";
+import { Mail, Phone, MapPin, Clock, MessageCircle } from "lucide-react";
+import Image from "next/image";
 import { useTranslations } from "next-intl";
 import ContactForm from "./ContactForm";
 import FactoryMap from "./FactoryMapLoader";
@@ -24,6 +25,15 @@ const FACTORY_LOCATIONS = [
     address: "Dongguan, Guangdong, China",
   },
 ];
+
+const CONTACT_PERSON = {
+  name: "Jenny",
+  mobile: "+86 158 1761 1067",
+  whatsappUrl: "https://wa.me/qr/NTUZIIJXD2DYD1",
+  wechatUrl: "https://u.wechat.com/MGgXfIW1_DaNC_g5mQ-pkVI",
+  whatsappQr: "/contact/jenny-whatsapp.png",
+  wechatQr: "/contact/jenny-wechat.png",
+};
 
 export default function ContactPage({ page }: { page: PageData }) {
   const t = useTranslations();
@@ -51,6 +61,65 @@ export default function ContactPage({ page }: { page: PageData }) {
           {/* Info side */}
           <div>
             <h2 className="text-2xl font-bold text-gray-900 mb-6">{t("contact.connect")}</h2>
+
+            {/* Contact person */}
+            <div className="mb-6 p-5 rounded-lg border border-orange-200 bg-orange-50/40">
+              <span className="text-xs font-semibold text-orange-600 uppercase tracking-widest">
+                {t("contact.personBadge")}
+              </span>
+              <div className="mt-2 flex flex-col sm:flex-row sm:items-start sm:justify-between gap-5">
+                <div>
+                  <h3 className="text-xl font-bold text-gray-900">{CONTACT_PERSON.name}</h3>
+                  <p className="text-sm text-gray-600">{t("contact.personRole")}</p>
+                  <p className="text-sm text-gray-600 mt-3 whitespace-nowrap">
+                    <span className="font-semibold text-gray-900">{t("contact.mobile")}:</span>{" "}
+                    <a
+                      href={`tel:${CONTACT_PERSON.mobile.replace(/\s/g, "")}`}
+                      className="text-orange-600 hover:text-orange-700"
+                    >
+                      {CONTACT_PERSON.mobile}
+                    </a>
+                  </p>
+                  <a
+                    href={CONTACT_PERSON.whatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 mt-4 px-4 py-2 rounded-lg whitespace-nowrap bg-[#25D366] text-white text-sm font-semibold hover:bg-[#1ebe5b] transition-colors"
+                  >
+                    <MessageCircle size={16} />
+                    {t("contact.whatsappCta")}
+                  </a>
+                </div>
+                <div className="flex gap-4 shrink-0">
+                  <a
+                    href={CONTACT_PERSON.whatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-center"
+                  >
+                    <Image
+                      src={CONTACT_PERSON.whatsappQr}
+                      alt={`${CONTACT_PERSON.name} WhatsApp QR code`}
+                      width={112}
+                      height={112}
+                      className="rounded-md border border-gray-200 bg-white p-1"
+                    />
+                    <span className="block text-xs font-semibold text-gray-700 mt-1">WhatsApp</span>
+                  </a>
+                  <div className="text-center">
+                    <Image
+                      src={CONTACT_PERSON.wechatQr}
+                      alt={`${CONTACT_PERSON.name} WeChat QR code`}
+                      width={112}
+                      height={112}
+                      className="rounded-md border border-gray-200 bg-white p-1"
+                    />
+                    <span className="block text-xs font-semibold text-gray-700 mt-1">{t("contact.wechat")}</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
             <div className="space-y-4">
               <div className="flex items-start gap-4 p-4 rounded-lg border border-gray-200 hover:border-orange-300 transition-colors">
                 <div className="w-10 h-10 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center shrink-0">
