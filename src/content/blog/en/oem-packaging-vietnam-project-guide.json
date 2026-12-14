@@ -1,0 +1,378 @@
+{
+  "seo": {
+    "title": "OEM Packaging in Vietnam: Artwork, Samples, QC, Documents",
+    "description": "How an OEM packaging project runs at a Vietnam factory: brief and quote, dieline, artwork, samples, quality control, trade terms and shipping documents."
+  },
+  "faqs": [
+    {
+      "a": "In an OEM project the design comes from the buyer and the factory manufactures it. In an ODM project the factory also does design work, such as the structure, the dieline or the artwork. Many projects mix the two. Jinhao Xinyuan says packs can be developed from customer artwork or engineered by its own prepress and structural design teams.",
+      "q": "What is the difference between OEM and ODM packaging?"
+    },
+    {
+      "a": "Its quote request asks for box dimensions as length x width x height, material and finish requirements, design artwork if available and the target quantity. The team usually returns a quotation within 24 to 48 hours. Adding the product weight, sales channel, insert, compliance needs and destination makes the quote more accurate.",
+      "q": "What does Jinhao Xinyuan need to quote an OEM packaging project?"
+    },
+    {
+      "a": "Jinhao Xinyuan describes incoming, in-process and outgoing quality control (IQC, IPQC and OQC), with automated vision inspection and manual sampling, and color measured with a spectrophotometer. Third-party inspection support is available on request. Agree the AQL level and the signed reference sample before production.",
+      "q": "How is quality checked during an OEM packaging order?"
+    },
+    {
+      "a": "The group supports FOB, CIF and DDP terms and split shipments from its Vietnam or China facilities. A typical document pack is a commercial invoice, packing list, bill of lading and certificate of origin, with certificate copies and test reports on request. Have your customs broker confirm the formats before the first shipment.",
+      "q": "Which shipping terms and documents can I expect?"
+    }
+  ],
+  "slug": "oem-packaging-vietnam-project-guide",
+  "draft": false,
+  "short": "OEM packaging from Vietnam: how a project runs",
+  "title": "OEM Packaging from Vietnam: How a Custom Packaging Project Runs, from Artwork to Shipping Documents",
+  "author": "Jinhao Xinyuan Group editorial team",
+  "blocks": [
+    {
+      "body": "OEM packaging means the factory makes packaging to your design and under your brand: your dimensions, your artwork, your materials and finishes. A project runs in six steps: brief and quote, dieline and structure, artwork and prepress, samples, production with quality control, then packing and shipping with a document pack. Jinhao Xinyuan Group runs OEM and ODM packaging work at its plant in Bac Ninh, Vietnam, and in Dongguan, China, and usually answers a complete quote request within 24 to 48 hours. Most delays come from an incomplete brief, artwork built on the wrong dieline, and changes made after the sample was approved.",
+      "type": "callout",
+      "title": "The short version",
+      "variant": "stat"
+    },
+    {
+      "text": "Buyers who search for OEM packaging in Vietnam usually already know what box they want. What they do not know is how the work is divided: what the factory needs from them, what comes back at each step, what they are expected to approve, and which papers travel with the goods. This guide walks through one project from the first email to the shipping documents, using the process Jinhao Xinyuan Group describes on its own pages for its Vietnam factory.",
+      "type": "text"
+    },
+    {
+      "text": "What does OEM packaging mean?",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "text": "OEM stands for original equipment manufacturer. In packaging it means contract manufacturing to the buyer's specification. You own the brand and the design, and the factory turns that design into boxes, cartons, labels or printed inserts. The factory's name does not appear on the pack unless a rule or a certification mark requires it.",
+      "type": "text"
+    },
+    {
+      "text": "Two related terms come up in the same conversations. ODM, original design manufacturing, means the factory also does the design work: the structure, the dieline, sometimes the artwork. Private label is the retail word for the same idea seen from the brand's side: a product and its packaging made by someone else and sold under your name. In practice most projects are a mix. A brand may bring finished artwork for one box and ask the factory to engineer the structure for the next.",
+      "type": "text"
+    },
+    {
+      "text": "Jinhao Xinyuan's home page describes OEM and ODM experience for retail, electronics, food and beverage and cosmetics brands. Its custom printed gift box page says boxes can be developed from customer artwork or fully engineered by its prepress and structural design teams. The steps below are the same either way. What changes is who prepares the dieline and the artwork.",
+      "type": "text"
+    },
+    {
+      "text": "What can be made as OEM packaging in Vietnam?",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "text": "The group's Vietnam plant is Vietnam Xinyuanjia Environment Technology Co., Ltd., in Tang Tien Industrial Cluster, Viet Yen, Bac Ninh Province. Its factory page describes offset printing, corrugation, lamination, die-cutting, folding, gluing and final assembly on one site, with Heidelberg and Komori presses, Bobst die-cutting and Jagenberg folding and gluing lines, and access to Hai Phong Port for export.",
+      "type": "text"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Corrugated packaging: shipping boxes, export cartons and die-cut mailer boxes in B, E and BC flute, printed by offset or flexo.",
+        "Folding cartons: offset or digitally printed paperboard cartons with die-cut windows, lamination and coatings.",
+        "Rigid boxes: two-piece lid and base, magnetic closure, drawer, book-style and collapsible constructions on wrapped greyboard.",
+        "Printed matter that ships with the product: labels, stickers, instruction manuals and inserts.",
+        "Inserts and trays in corrugated board and paperboard that hold the product inside the box."
+      ]
+    },
+    {
+      "text": "The second base, in Dongguan, China, is described on the site as the plant for premium color boxes and precision finishing. A project can run in one base or be split across both, which is covered near the end of this guide.",
+      "type": "text"
+    },
+    {
+      "text": "The six steps of an OEM packaging project",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "rows": [
+        [
+          "1. Brief and quote",
+          "Box dimensions (L x W x H), material and finish, artwork if you have it, target quantity",
+          "A written quotation with material and finish recommendations",
+          "The specification the price is based on"
+        ],
+        [
+          "2. Dieline and structure",
+          "The product or its exact dimensions and weight, or your existing dieline",
+          "A structural drawing or dieline for the pack",
+          "Dimensions, opening, insert and how the pack is erected"
+        ],
+        [
+          "3. Artwork and prepress",
+          "Artwork placed on the approved dieline, color references, barcodes and legal text",
+          "A prepress check and a proof",
+          "Layout, text, color targets and finish positions"
+        ],
+        [
+          "4. Samples",
+          "Feedback on fit, color and finish; the real product for a fit test",
+          "A physical sample, and a transit test report if you ask for one",
+          "The signed sample that production must match"
+        ],
+        [
+          "5. Production and QC",
+          "The purchase order and any inspection requirements",
+          "Production with incoming, in-process and outgoing checks",
+          "The inspection result, before the goods leave"
+        ],
+        [
+          "6. Packing and shipping",
+          "Trade terms, destination, forwarder details, labeling rules for outer cartons",
+          "Packed goods and the document pack",
+          "Documents, checked before the vessel sails where possible"
+        ]
+      ],
+      "type": "table",
+      "caption": "The steps of an OEM packaging project. The brief items in step 1 are the four listed in Jinhao Xinyuan's own quote request.",
+      "headers": [
+        "Step",
+        "What you send",
+        "What the factory returns",
+        "What you approve"
+      ]
+    },
+    {
+      "text": "Step 1: The brief and the quote",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "text": "Jinhao Xinyuan's quote request asks for four things: box dimensions as length x width x height, material and finish requirements, design artwork if it is available, and the target quantity. The site says the team responds within 24 to 48 hours with a quotation that includes material and finish recommendations. For rigid boxes, its rigid box page says the engineering team returns a structural drawing, a prototype timeline and a per-unit quotation in the same window.",
+      "type": "text"
+    },
+    {
+      "text": "Four items are the minimum. A brief that also answers the questions below gets a price that does not change later, and a first sample that is closer to right.",
+      "type": "text"
+    },
+    {
+      "type": "list",
+      "items": [
+        "The product: what goes in the box, its size and weight, and whether it is fragile, liquid, food or cosmetic.",
+        "Inside or outside dimensions: say which one your numbers are. The difference is the board thickness, and it decides whether the product fits.",
+        "The channel: retail shelf, e-commerce parcel, gift program or export pallet. It changes the board grade and the tests that matter.",
+        "Print and finishes: number of colors, Pantone references, lamination, foil, embossing, spot UV.",
+        "Inserts: what holds the product, and in which material.",
+        "Compliance: the certificates and declarations your customer or market requires, such as an FSC claim on the pack.",
+        "Quantities: the first order and the expected repeat volume, and whether several sizes share one design.",
+        "Destination and trade terms: the port or address, and whether you want FOB, CIF or DDP."
+      ]
+    },
+    {
+      "text": "Step 2: Dieline and structural design",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "text": "The dieline is the flat drawing of the pack: every cut line, crease, glue flap, window and perforation, at real size. It is the contract between the designer and the die-cutter. Artwork is placed on it, the cutting die is made from it, and the folder-gluer or the hand-assembly team is set up around it.",
+      "type": "text"
+    },
+    {
+      "text": "There are two routes. If you have a proven dieline from an existing pack, send it and ask the factory to confirm it runs on their equipment. If you do not, the factory draws one. Jinhao Xinyuan's home page says its in-house design team assists with structural engineering, dieline creation and visual artwork, and its gift box pages describe custom dielines, CAD development and product-fitting engineering for all shapes and sizes.",
+      "type": "text"
+    },
+    {
+      "text": "Either way, agree the dieline before anyone finishes the artwork. A dieline drawn for another factory's board or machines may need small changes to flap sizes, glue areas or crease allowances. Artwork built on the old version then has to be moved, and that is where text ends up too close to a crease or a barcode lands on a fold.",
+      "type": "text"
+    },
+    {
+      "text": "Step 3: Artwork and prepress",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "text": "The site lists the accepted artwork formats: Adobe Illustrator (.AI), print-ready PDF at 300 DPI minimum, and CDR files. If you have no final artwork, the design team can create it from your brand guidelines. Whoever prepares the file, a print-ready packaging file normally carries the following.",
+      "type": "text"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Artwork on its own layer over the approved dieline, with the dieline kept as a separate, non-printing layer.",
+        "Bleed past every cut edge, and text and logos kept clear of cuts, creases and glue flaps.",
+        "Fonts outlined or supplied, and images at print resolution.",
+        "Spot colors named by Pantone reference, not described in words.",
+        "Separate layers or files for foil, embossing, spot UV and any varnish-free glue areas.",
+        "Barcodes at the size and position your retailer requires, plus recycling marks, origin marking and legal text for each market."
+      ]
+    },
+    {
+      "text": "Color is the part of prepress that causes the most argument, so define it with a reference rather than an opinion. The group's certification page lists GMI certification for lithographic and flexographic printing and a G7 Master Facility qualification, and the home page describes a color management system that measures Delta-E with a spectrophotometer to keep repeat orders within tolerance. Those systems need a target. Give Pantone numbers, and if you have an approved printed sample from an earlier run, send it as the physical reference.",
+      "type": "text"
+    },
+    {
+      "text": "Step 4: Samples",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "text": "A sample answers questions a drawing cannot: does the product fit, does the lid close, does the color read correctly on this paper, does the finish feel right. The home page says the factory produces physical samples to validate all craft details before full production, once production intent is confirmed. Ask at quote stage what kind of sample you will get, because the word covers several different things.",
+      "type": "text"
+    },
+    {
+      "rows": [
+        [
+          "Structure sample (plain, unprinted)",
+          "Size, fit around the product, how the pack opens and closes, insert layout",
+          "Color, print quality, finishes"
+        ],
+        [
+          "Printed proof",
+          "Layout, text, color against the reference",
+          "Structure, and often the real finishes"
+        ],
+        [
+          "Pre-production sample",
+          "The finished pack in the intended board, print and finishes",
+          "Run-to-run variation across a full order"
+        ]
+      ],
+      "type": "table",
+      "caption": "Common sample types in a packaging project. Confirm with the factory which one is being quoted and what it includes.",
+      "headers": [
+        "Sample type",
+        "What it shows",
+        "What it does not show"
+      ]
+    },
+    {
+      "text": "Test the sample the way the pack will be used. Put the real product in it, close it, shake it, stack it. For shipping packs, ask for a transit test on the approved design. The certification page describes an ISTA-certified testing laboratory for drop, vibration, compression and environmental conditioning, and the Vietnam factory page lists compression, drop and stacking tests. Ask for the report to name your pack and the procedure that matches your channel.",
+      "type": "text"
+    },
+    {
+      "body": "The most expensive change in a packaging project is the one made after the sample was approved: a slightly different brand color, a different foil, a box that needs to be a little taller for a new product version. Each one can mean a new die, new plates or a new sample round. Collect every stakeholder's comments on the sample before signing, then treat the signed sample as final.",
+      "type": "callout",
+      "title": "Freeze the specification at sample sign-off",
+      "variant": "warning"
+    },
+    {
+      "text": "Step 5: Production and quality control",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "text": "Jinhao Xinyuan describes its quality system as three stages: incoming quality control (IQC), in-process quality control (IPQC) and outgoing quality control (OQC), combining automated vision inspection with manual sampling. The factories page adds ISO 9001 workflows, bar-code traceability and AQL checkpoints. The site also says third-party inspection support is available on request.",
+      "type": "text"
+    },
+    {
+      "text": "Agree the acceptance rules before the order, not after a problem. State the AQL level you work to, which defects count as critical, major and minor for this pack, and what happens if a lot fails. If your company uses an outside inspection firm, tell the factory at the start so the inspection date is planned into the schedule.",
+      "type": "text"
+    },
+    {
+      "text": "Step 6: Packing, trade terms and shipping documents",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "text": "The home page says the group supports FOB, CIF and DDP trade terms, offers split shipments from either its China or Vietnam facilities, and helps connect buyers with international freight forwarders. The Vietnam factory ships through Hai Phong Port. Choose the term before you compare quotes, because the same box has a different price under each one.",
+      "type": "text"
+    },
+    {
+      "type": "list",
+      "items": [
+        "FOB: the factory delivers the goods on board at the export port. You book and pay the sea freight and everything after it.",
+        "CIF: the factory also arranges and pays freight and insurance to your destination port. Import clearance and delivery are yours.",
+        "DDP: the price includes delivery to your address with duties paid. It is the simplest to buy and the hardest to compare, so ask what is included."
+      ]
+    },
+    {
+      "text": "Packaging is light and bulky, so how it is packed matters. Settle the outer carton size and count, pallet type and height, labels on each outer carton, and whether rigid boxes ship assembled or flat. The rigid box page says collapsible rigid boxes reduce inbound freight volume by up to 70% compared with pre-assembled boxes.",
+      "type": "text"
+    },
+    {
+      "rows": [
+        [
+          "Commercial invoice",
+          "States seller, buyer, goods, quantity, value and trade terms for customs",
+          "Description, quantity and value match the purchase order; the FSC claim and certificate code appear if you need them"
+        ],
+        [
+          "Packing list",
+          "Shows how the goods are packed: cartons, pallets, weights and dimensions",
+          "Counts and carton marks match what was agreed"
+        ],
+        [
+          "Bill of lading",
+          "The carrier's receipt and transport document for the sea shipment",
+          "Shipper, consignee and notify party are exactly as your forwarder or bank requires"
+        ],
+        [
+          "Certificate of origin",
+          "States the country where the goods were made",
+          "The form your customs broker asked for, and that the named manufacturer is the site that made the goods"
+        ]
+      ],
+      "type": "table",
+      "caption": "A typical document pack for an export packaging order. Your customs broker decides the exact list for your market.",
+      "headers": [
+        "Document",
+        "What it is for",
+        "What to check"
+      ]
+    },
+    {
+      "text": "The Vietnam factory page lists FSC Chain of Custody, ISO 9001:2015, SMETA and a CAPR corrective action report for the Bac Ninh site, and the certifications page says the compliance team provides authenticated copies of certificates and audit reports on request. Ask for them at quote stage and have your broker confirm the document formats before the first shipment, so the goods are not held at the port over paperwork.",
+      "type": "text"
+    },
+    {
+      "text": "Who owns the artwork, dieline and tooling?",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "text": "In an OEM project the brand and the artwork are yours. The items made along the way are less obvious: the dieline the factory drew, the cutting die, the printing plates, foil and embossing dies. Practice differs between suppliers, so settle it in writing with the quote. Ask whether tooling is charged separately or included in the unit price, how long it is kept for repeat orders, and whether you receive the final dieline file. Ask also how your artwork and unreleased designs are kept confidential. None of this is contentious if it is raised at the start.",
+      "type": "text"
+    },
+    {
+      "text": "What should you ask about MOQ, lead time and price?",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "text": "This guide does not quote minimum order quantities, lead times or prices. They depend on the product type, board, finishes, quantity and season, and the figures differ between product lines. Ask for them in writing against your own specification: the minimum quantity for this pack, the sample lead time and what the sample includes, the production lead time counted from sample approval, the shipping port and the trade terms. A complete quote request gets an answer within 24 to 48 hours.",
+      "type": "text"
+    },
+    {
+      "body": "Send the box dimensions, material and finish, your artwork or dieline if you have them, the quantity and the destination. We will reply with a quotation and material recommendations, and tell you which samples and documents are available for your pack.",
+      "href": "/contact-us/",
+      "type": "cta",
+      "title": "Start an OEM packaging project"
+    }
+  ],
+  "cluster": "sourcing",
+  "related": [
+    {
+      "kind": "page",
+      "slug": "vietnam-xinyuanjia",
+      "label": "Vietnam Xinyuanjia: the Bac Ninh factory"
+    },
+    {
+      "kind": "blog",
+      "slug": "two-bases-one-standard-vietnam-china-packaging-lines",
+      "label": "Two bases, one standard: Vietnam and China lines"
+    },
+    {
+      "kind": "blog",
+      "slug": "china-to-vietnam-supplier-switch-playbook",
+      "label": "China-to-Vietnam packaging switch playbook"
+    },
+    {
+      "kind": "blog",
+      "slug": "made-in-vietnam-verification-substantial-transformation",
+      "label": "Made in Vietnam: proving origin"
+    }
+  ],
+  "category": "Sourcing guides",
+  "coverAlt": "Packaging engineer at a factory worktable checking a printed carton sample against a flat dieline drawing and a color swatch book, with stacked printed sheets and an offset press in the background",
+  "keywords": [
+    "oem packaging vietnam",
+    "oem packaging manufacturer vietnam",
+    "private label packaging vietnam",
+    "custom packaging manufacturer vietnam",
+    "packaging dieline",
+    "packaging sampling",
+    "packaging quality control"
+  ],
+  "updatedAt": "2026-12-14",
+  "coverImage": "/blog/oem-packaging-vietnam-project-guide-hero.jpg",
+  "readingMin": 10,
+  "description": "A step-by-step guide to an OEM or private-label packaging project made in Vietnam: the brief and quote, dieline and structure, artwork and prepress, samples, production quality control, trade terms and the shipping documents to ask for.",
+  "publishedAt": "2026-12-14"
+}
