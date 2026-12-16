@@ -1,24 +1,41 @@
 import type { MetadataRoute } from "next";
 
-const SITE = "https://jinhaoxy.com";
+const SITE_URL = "https://jinhaoxy.com";
+
+/**
+ * AI crawlers are named explicitly so answer engines (ChatGPT, Claude,
+ * Perplexity, Gemini) can quote the site, and so a future tightening of `*`
+ * cannot lock them out. A bot with its own group ignores the `*` group, so
+ * every named group repeats the same disallow list.
+ */
+const DISALLOW = ["/api/"];
+
+const AI_CRAWLERS = [
+  "GPTBot",
+  "ChatGPT-User",
+  "OAI-SearchBot",
+  "ClaudeBot",
+  "anthropic-ai",
+  "Claude-User",
+  "PerplexityBot",
+  "Perplexity-User",
+  "Google-Extended",
+  "GoogleOther",
+  "Applebot",
+  "Applebot-Extended",
+  "CCBot",
+  "Bytespider",
+  "Amazonbot",
+  "meta-externalagent",
+];
 
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      // Default: allow everything except API routes
-      { userAgent: "*", allow: "/", disallow: ["/api/"] },
-      // Explicit AI crawler allowlist (matches what's on the WordPress site)
-      { userAgent: "GPTBot", allow: "/" },
-      { userAgent: "ChatGPT-User", allow: "/" },
-      { userAgent: "Google-Extended", allow: "/" },
-      { userAgent: "PerplexityBot", allow: "/" },
-      { userAgent: "ClaudeBot", allow: "/" },
-      { userAgent: "anthropic-ai", allow: "/" },
-      { userAgent: "Claude-Web", allow: "/" },
-      { userAgent: "CCBot", allow: "/" },
-      { userAgent: "Applebot-Extended", allow: "/" },
+      { userAgent: "*", allow: "/", disallow: DISALLOW },
+      ...AI_CRAWLERS.map((userAgent) => ({ userAgent, allow: "/", disallow: DISALLOW })),
     ],
-    sitemap: `${SITE}/sitemap.xml`,
-    host: SITE,
+    sitemap: `${SITE_URL}/sitemap.xml`,
+    host: SITE_URL,
   };
 }
