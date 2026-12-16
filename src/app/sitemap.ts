@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import manifest from "@/content/manifest.json";
 import { getAllArticles } from "@/lib/blog";
+import { pageLastModified } from "@/lib/page-lastmod";
 
 const SITE = "https://jinhaoxy.com";
 const LOCALES = ["en", "vi", "zh"] as const;
@@ -50,9 +51,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
       entries.push({
         url: urlFor(locale, slug),
-        // No lastModified: static pages have no per-page edit date, and
-        // `new Date()` stamped every URL "modified now" on every build,
-        // which teaches Google to ignore lastmod for the whole site.
+        // Last git commit date of the page's own source (content JSON +
+        // dedicated component), never the build time: `new Date()` on every
+        // URL teaches Google to ignore lastmod. See src/lib/page-lastmod.ts.
+        lastModified: pageLastModified(locale, slug),
         changeFrequency: slug === "home" ? "weekly" : "monthly",
         priority: slug === "home" ? 1.0 : slug === "about-us" || slug === "products" ? 0.9 : 0.7,
         alternates: { languages },

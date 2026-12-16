@@ -1,10 +1,19 @@
 import HomePage from "@/components/HomePage";
 import { setRequestLocale } from "next-intl/server";
+import { hasLocale } from "next-intl";
+import { notFound } from "next/navigation";
+import { routing } from "@/i18n/routing";
 import type { PageData } from "@/components/PageRenderer";
 import type { Metadata } from "next";
 
 const SITE_URL = "https://jinhaoxy.com";
 const SITE_NAME = "Jinhao Xinyuan Group";
+
+// The middleware matcher skips any path containing a dot (/llms.txt, /foo.xml),
+// so such requests reach this route with locale = "foo.xml". Only the real
+// locales from generateStaticParams (in the layout) exist; anything else 404s
+// instead of crashing on the dynamic content import below.
+export const dynamicParams = false;
 
 export async function generateMetadata({
   params,
@@ -55,6 +64,7 @@ export default async function Home({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
   const mod = await import(`@/content/${locale}/home.json`);
   const page = mod.default as PageData;
