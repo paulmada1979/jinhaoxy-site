@@ -39,6 +39,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const entries: MetadataRoute.Sitemap = [];
 
+  // Dedicated FAQ page (src/app/[locale]/faq). Its answers live in home.json,
+  // so its lastmod follows the homepage content.
+  for (const locale of LOCALES) {
+    entries.push({
+      url: urlFor(locale, "faq"),
+      lastModified: pageLastModified(locale, "home"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+      alternates: {
+        languages: {
+          en: urlFor("en", "faq"),
+          vi: urlFor("vi", "faq"),
+          zh: urlFor("zh", "faq"),
+          "x-default": urlFor("en", "faq"),
+        },
+      },
+    });
+  }
+
   // Page slugs from manifest
   for (const slug of slugs) {
     for (const locale of LOCALES) {

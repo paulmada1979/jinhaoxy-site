@@ -48,11 +48,11 @@ export default function FAQ({ items, heading }: { items: FAQItem[]; heading?: st
                     {isOpen ? <Minus size={14} /> : <Plus size={14} />}
                   </span>
                 </button>
-                {isOpen && (
-                  <div className="px-5 pb-5 text-sm text-gray-600 leading-relaxed">
-                    {item.a}
-                  </div>
-                )}
+                {/* Always in the HTML, only hidden when closed: crawlers and AI
+                    answer engines must see every answer, not just the open one. */}
+                <div hidden={!isOpen} className="px-5 pb-5 text-sm text-gray-600 leading-relaxed">
+                  {item.a}
+                </div>
               </div>
             );
           })}
