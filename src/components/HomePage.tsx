@@ -71,6 +71,7 @@ export default function HomePage({ page }: { page: PageData }) {
           alt=""
           fill
           priority
+          fetchPriority="high"
           className="object-cover object-center opacity-60"
           sizes="100vw"
         />

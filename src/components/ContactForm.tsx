@@ -3,7 +3,7 @@
 import { useLocale, useTranslations } from "next-intl";
 import { usePathname } from "next/navigation";
 import { useState, type FormEvent } from "react";
-import { usePostHog } from "posthog-js/react";
+import { getPostHog, loadPostHog } from "@/lib/posthog-client";
 import { Send, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
 
 export interface ContactFormProps {
@@ -31,7 +31,6 @@ export default function ContactForm({
   const t = useTranslations();
   const locale = useLocale();
   const pathname = usePathname();
-  const posthog = usePostHog();
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
   const [errorMsg, setErrorMsg] = useState<string>("");
 
@@ -41,6 +40,8 @@ export default function ContactForm({
 
     const form = e.currentTarget;
     const data = new FormData(form);
+    // PostHog loads lazily after page idle; usually ready by submit time.
+    const posthog = getPostHog();
 
     const payload = {
       name: String(data.get("name") || ""),
@@ -79,8 +80,9 @@ export default function ContactForm({
       // call is strippable by tracker-blockers, so it is NOT the source of
       // truth — /api/contact captures `contact_form_submitted` server-side and
       // performs the same identify there, using the distinctId forwarded above.
-      if (posthog && payload.email) {
-        posthog.identify(payload.email, {
+      const ph = posthog ?? (await loadPostHog());
+      if (ph && payload.email) {
+        ph.identify(payload.email, {
           email: payload.email,
           name: payload.name || undefined,
           company: payload.company || undefined,

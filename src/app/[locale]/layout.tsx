@@ -14,6 +14,10 @@ import "../globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
 
+// Message namespaces used by client components (Header, FAQ, ContactForm).
+// Add a namespace here if a new "use client" component calls useTranslations.
+const CLIENT_MESSAGE_NAMESPACES = ["nav", "topbar", "megamenu", "faq", "contactForm"] as const;
+
 const SITE_URL = "https://jinhaoxy.com";
 const SITE_NAME = "Jinhao Xinyuan Group";
 const DEFAULT_TITLE = "Jinhao Xinyuan Group — Premium Packaging Manufacturer";
@@ -87,6 +91,13 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   const messages = await getMessages();
+  // Only ship the namespaces that client components ("use client") read.
+  // Server components get the full catalog via getTranslations/useTranslations
+  // on the server; serialising all ~140 KB into every page's RSC payload made
+  // the HTML ~300 KB and cost main-thread time on mobile.
+  const clientMessages = Object.fromEntries(
+    CLIENT_MESSAGE_NAMESPACES.filter((ns) => ns in messages).map((ns) => [ns, messages[ns]]),
+  );
 
   // Which locales each blog article exists in, so the header language
   // switcher never links to a /vi/ or /zh/ article that doesn't exist (404).
@@ -125,7 +136,7 @@ export default async function LocaleLayout({
     <html lang={locale} className={`${inter.className} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-white text-gray-900">
         <PostHogProvider>
-          <NextIntlClientProvider messages={messages}>
+          <NextIntlClientProvider messages={clientMessages}>
             <Header blogLocales={blogLocales} />
             <main className="flex-1">{children}</main>
             <Footer />
@@ -149,7 +160,7 @@ export default async function LocaleLayout({
           Source: Apollo → Website Visitors → install tracking code.
         */}
         {(process.env.NEXT_PUBLIC_APOLLO_APP_ID ?? "69e751b0fe4cf7001de2638c") && (
-          <Script id="apollo-website-tracker" strategy="afterInteractive">
+          <Script id="apollo-website-tracker" strategy="lazyOnload">
             {`function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions.onLoad({appId:"${process.env.NEXT_PUBLIC_APOLLO_APP_ID ?? "69e751b0fe4cf7001de2638c"}"})},document.head.appendChild(o)}initApollo();`}
           </Script>
         )}
