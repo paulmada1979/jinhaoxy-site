@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import type { PageData } from "@/components/PageRenderer";
 import type { Metadata } from "next";
+import { jsonLdString } from "@/lib/structured-data";
 
 const SITE_URL = "https://jinhaoxy.com";
 const SITE_NAME = "Jinhao Xinyuan Group";
@@ -68,5 +69,24 @@ export default async function Home({
   setRequestLocale(locale);
   const mod = await import(`@/content/${locale}/home.json`);
   const page = mod.default as PageData;
-  return <HomePage page={page} />;
+  // WebSite node. No SearchAction: the site has no search URL.
+  // publisher -> the Organization emitted by the locale layout (same @id).
+  const websiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${SITE_URL}/#website`,
+    name: SITE_NAME,
+    url: `${SITE_URL}/`,
+    inLanguage: locale,
+    publisher: { "@id": `${SITE_URL}/#organization` },
+  };
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdString(websiteSchema) }}
+      />
+      <HomePage page={page} />
+    </>
+  );
 }

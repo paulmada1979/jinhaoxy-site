@@ -97,6 +97,7 @@ export default async function LocaleLayout({
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": `${SITE_URL}/#organization`,
     name: SITE_NAME,
     alternateName: ["XinYuan", "Jinhao Xinyuan", "新缘佳"],
     url: SITE_URL,

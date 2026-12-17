@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { jsonLdString } from "@/lib/structured-data";
 import type { Metadata } from "next";
 import {
   getAllArticles,
@@ -110,9 +111,35 @@ export default async function BlogArticle({
     notFound();
   }
 
+  // BreadcrumbList: Home > Blog > Article, absolute URLs in the canonical
+  // pattern (en unprefixed, vi/zh prefixed, trailing slash). Labels are the
+  // nav strings the header already shows.
+  const t = await getTranslations({ locale, namespace: "nav" });
+  const localePart = locale === "en" ? "" : `/${locale}`;
+  const breadcrumbFor = (title: string) => ({
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: t("home"), item: `${SITE_URL}${localePart}/` },
+      { "@type": "ListItem", position: 2, name: t("blog"), item: `${SITE_URL}${localePart}/blog/` },
+      { "@type": "ListItem", position: 3, name: title, item: `${SITE_URL}${pathFor(locale, slug)}` },
+    ],
+  });
+  const breadcrumbScript = (title: string) => (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: jsonLdString(breadcrumbFor(title)) }}
+    />
+  );
+
   if (entry.kind === "tsx") {
     const Component = entry.Component;
-    return <Component />;
+    return (
+      <>
+        {breadcrumbScript(entry.meta.title)}
+        <Component />
+      </>
+    );
   }
 
   const data = getArticleData(entry, locale as Locale);
@@ -125,6 +152,9 @@ export default async function BlogArticle({
       Boolean(getArticle(r.slug)?.availableLocales.includes(locale as Locale)),
   );
   return (
-    <BlogArticleRenderer article={{ ...data, related }} locale={locale as Locale} />
+    <>
+      {breadcrumbScript(data.title)}
+      <BlogArticleRenderer article={{ ...data, related }} locale={locale as Locale} />
+    </>
   );
 }
