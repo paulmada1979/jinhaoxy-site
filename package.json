@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "postbuild": "node scripts/indexnow-submit.mjs --submit || true",
     "start": "next start",
     "lint": "eslint",
     "indexnow": "node scripts/indexnow-submit.mjs",

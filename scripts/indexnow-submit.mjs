@@ -8,12 +8,17 @@
 //   npm run indexnow                                   # dry run: whole sitemap
 //   node scripts/indexnow-submit.mjs URL [URL ...]     # dry run: just these URLs
 //   node scripts/indexnow-submit.mjs --file urls.txt   # dry run: one URL per line (# comments ok)
-//   ...add --submit to any of the above to actually POST.
+//   ...add --submit to any of the above to actually POST (see DEPLOY GATE).
 //
 // Default is a DRY RUN: it prints the payload and makes no network write.
 // Without explicit URLs it reads the sitemap the last local build produced
 // (.next/server/app/sitemap.xml.body), falling back to the live sitemap.
-// Nothing calls this automatically (no postbuild hook).
+//
+// DEPLOY GATE (as jinlai). --submit is honoured only on a Vercel production
+// build (VERCEL_ENV=production) or with INDEXNOW_FORCE=1 set explicitly, so a
+// local build never POSTs; the script returns before any fetch(). Wired to
+// `postbuild` with "|| true", so every production deploy submits the sitemap
+// that build produced and a failed ping never fails the build.
 //
 // No dependencies. Requires Node 18+ (global fetch).
 
@@ -111,8 +116,18 @@ function batch(arr, size) {
   return out;
 }
 
+const isDeployBuild =
+  process.env.VERCEL_ENV === "production" || process.env.INDEXNOW_FORCE === "1";
+
 async function main() {
   const opts = parseArgs(process.argv.slice(2));
+  if (opts.submit && !isDeployBuild) {
+    console.log(
+      "indexnow: --submit ignored - not a production deploy build (VERCEL_ENV!=production, INDEXNOW_FORCE!=1).",
+    );
+    console.log("indexnow: skipped. No network request of any kind was made.");
+    return;
+  }
   const urls = [...new Set(await collectUrls(opts))];
   assertSameHost(urls);
   const batches = batch(urls, BATCH_SIZE);
