@@ -91,6 +91,7 @@ export default function LargeGiftBoxesPage() {
           alt=""
           fill
           priority
+          fetchPriority="high"
           className="object-cover object-center"
           style={{ opacity: 0.5 }}
           sizes="100vw"

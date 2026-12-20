@@ -102,6 +102,7 @@ export default function MagneticClosurePage() {
           alt=""
           fill
           priority
+          fetchPriority="high"
           className="object-cover object-center"
           style={{ opacity: 0.55 }}
           sizes="100vw"

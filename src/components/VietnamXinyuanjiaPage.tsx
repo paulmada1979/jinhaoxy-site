@@ -92,6 +92,7 @@ export default function VietnamXinyuanjiaPage() {
           alt=""
           fill
           priority
+          fetchPriority="high"
           className="object-cover object-center"
           sizes="100vw"
         />
@@ -133,7 +134,7 @@ export default function VietnamXinyuanjiaPage() {
             </h2>
             <p className="text-gray-600 text-base leading-relaxed mb-4">
               {t("vietnamXinyuanjia.aboutDesc1Pre")}
-              <strong className="text-gray-900">20,000 m²</strong>
+              <strong className="text-gray-900">30,000 m²</strong>
               {t("vietnamXinyuanjia.aboutDesc1Mid")}
               <strong className="text-gray-900">{t("vietnamXinyuanjia.aboutDesc1Staff")}</strong>
               {t("vietnamXinyuanjia.aboutDesc1Post")}
@@ -340,7 +341,7 @@ export default function VietnamXinyuanjiaPage() {
       <section className="py-12 bg-white border-y border-gray-100">
         <div className="max-w-5xl mx-auto px-4 lg:px-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           <div>
-            <p className="text-3xl font-bold text-orange-600">20,000 m²</p>
+            <p className="text-3xl font-bold text-orange-600">30,000 m²</p>
             <p className="text-xs text-gray-500 uppercase tracking-wider mt-1">{t("vietnamXinyuanjia.stat1Label")}</p>
           </div>
           <div>

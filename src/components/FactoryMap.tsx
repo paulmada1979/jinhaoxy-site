@@ -47,7 +47,6 @@ const DEFAULT_LOCATIONS: FactoryLocation[] = [
     city: "Dongguan",
     coords: [23.0207, 113.7518],
     address: "Dongguan, Guangdong, China",
-    slug: "hai-duong-factory",
   },
 ];
 

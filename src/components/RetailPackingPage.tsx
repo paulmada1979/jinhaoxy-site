@@ -64,6 +64,7 @@ export default function RetailPackingPage() {
           alt=""
           fill
           priority
+          fetchPriority="high"
           className="object-cover object-center"
           sizes="100vw"
         />

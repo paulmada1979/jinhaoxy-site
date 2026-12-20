@@ -27,6 +27,7 @@ export default function HeroBackgroundVideo({
         alt={alt}
         fill
         priority={priority}
+        fetchPriority={priority ? "high" : undefined}
         className="object-cover object-center"
         style={{ opacity: imageOpacity }}
         sizes="100vw"

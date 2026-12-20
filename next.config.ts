@@ -7,7 +7,7 @@ const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 // English slugs were kept 1:1 from WP, so EN doesn't need explicit redirects.
 const VI_SLUG_MAP: Record<string, string> = {
   "chinh-sach-cookie": "cookie-policy",
-  "nha-may-hai-duong": "hai-duong-factory",
+  // "nha-may-hai-duong" is redirected straight to /vi/factories/ below (no Hai Duong plant).
   "chung-nhan": "certifications",
   "ve-chung-toi": "about-us",
   "bao-bi-tieu-dung": "consumer-packaging",
@@ -67,6 +67,19 @@ const nextConfig: NextConfig = {
     r.push({ source: "/conctact-us/", destination: "/contact-us/", permanent: true });
     r.push({ source: "/vi/conctact-us/", destination: "/vi/contact-us/", permanent: true });
     r.push({ source: "/zh/conctact-us/", destination: "/zh/contact-us/", permanent: true });
+
+    // There is no Hai Duong plant (Paul, 2026-11-16): the /hai-duong-factory/
+    // page and the Hai Duong tour article were removed 2026-12-20. 301 the old
+    // URLs to the closest live pages.
+    for (const lp of ["", "/vi", "/zh"]) {
+      r.push({ source: `${lp}/hai-duong-factory/`, destination: `${lp}/factories/`, permanent: true });
+      r.push({
+        source: `${lp}/blog/hai-duong-corrugated-factory-tour/`,
+        destination: `${lp}/blog/corrugated-mailer-specs-explained/`,
+        permanent: true,
+      });
+    }
+    r.push({ source: "/vi/nha-may-hai-duong/", destination: "/vi/factories/", permanent: true });
 
     // Vietnamese localized WP slugs → English slugs under /vi/
     for (const [vi, en] of Object.entries(VI_SLUG_MAP)) {

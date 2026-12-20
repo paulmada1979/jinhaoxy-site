@@ -9,7 +9,7 @@ const intlMiddleware = createMiddleware(routing);
 // matching can't reliably handle non-ASCII characters in `source` patterns.
 const ZH_SLUG_MAP: Record<string, string> = {
   "cookie政策": "cookie-policy",
-  "海阳工厂": "hai-duong-factory",
+  "海阳工厂": "factories", // there is no Hai Duong plant; old page removed 2026-12
   "认证": "certifications",
   "关于我们": "about-us",
   "消费品包装": "consumer-packaging",

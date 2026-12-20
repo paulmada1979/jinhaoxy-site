@@ -620,7 +620,7 @@ export default function VietnamPackagingTariffGuide() {
           </h2>
           <p className="text-gray-700 leading-relaxed mb-4">
             We operate two integrated facilities — a 30,000 m² FSC- and
-            ISO-certified plant in Bac Ninh, Vietnam, and a 13,900 m² premium
+            ISO-certified plant in Bac Ninh, Vietnam, and a 20,000 m² premium
             color-box plant in Dongguan, China. Most of our US, UK, and AU
             shipments now route through Bac Ninh for the tariff reasons covered
             in this guide. Buyers needing top-end specialty finishing on a

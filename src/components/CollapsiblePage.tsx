@@ -101,6 +101,7 @@ export default function CollapsiblePage() {
           alt=""
           fill
           priority
+          fetchPriority="high"
           className="object-cover object-center"
           style={{ opacity: 0.55 }}
           sizes="100vw"
