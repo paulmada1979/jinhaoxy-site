@@ -6,7 +6,6 @@ import {
   Award,
   FileCheck,
   Leaf,
-  Palette,
   Target,
   FlaskConical,
   UserCheck,
@@ -37,13 +36,6 @@ export default function CertificationsPage() {
       title: t("certifications.fscTitle"),
       subtitle: t("certifications.fscSubtitle"),
       desc: t("certifications.fscDesc"),
-    },
-    {
-      icon: Palette,
-      color: "bg-purple-500",
-      title: t("certifications.gmiTitle"),
-      subtitle: t("certifications.gmiSubtitle"),
-      desc: t("certifications.gmiDesc"),
     },
     {
       icon: Target,

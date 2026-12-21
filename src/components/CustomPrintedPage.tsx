@@ -343,7 +343,7 @@ export default function CustomPrintedPage() {
               ))}
             </div>
             <div className="flex flex-wrap gap-2 mt-6">
-              {["FSC®", "ISO 9001", "SMETA-4P", "GMI"].map((c) => (
+              {["FSC®", "ISO 9001", "SMETA-4P"].map((c) => (
                 <span
                   key={c}
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs font-semibold text-gray-700 shadow-sm"

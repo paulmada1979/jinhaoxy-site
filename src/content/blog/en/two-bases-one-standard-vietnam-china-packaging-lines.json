@@ -5,7 +5,7 @@
   },
   "faqs": [
     {
-      "a": "The group's certification page lists FSC chain-of-custody, ISO 9001:2015, SMETA, GMI, G7 and ISTA credentials across its factories, and cites SMETA-4P audits across all sites. Certificate scope differs by site and product, so ask for the pack for the specific factory that will make your job, and verify the numbers on the issuers' registers.",
+      "a": "The group's certification page lists FSC chain-of-custody, ISO 9001:2015, SMETA, G7 and ISTA credentials across its factories, and cites SMETA-4P audits across all sites. Certificate scope differs by site and product, so ask for the pack for the specific factory that will make your job, and verify the numbers on the issuers' registers.",
       "q": "Is the same certification pack available for both bases?"
     },
     {
@@ -13,8 +13,8 @@
       "q": "Does FSC certification mean my carton can carry the FSC label?"
     },
     {
-      "a": "ISTA protocols simulate transit hazards such as drops, vibration and compression, and show whether a specific pack survives distribution. GMI concerns print quality and color reproduction against a measurable standard. One is about durability, the other about appearance. Neither addresses recyclability or fiber origin.",
-      "q": "What is the difference between ISTA testing and GMI certification?"
+      "a": "ISTA protocols simulate transit hazards such as drops, vibration and compression, and show whether a specific pack survives distribution. G7 concerns print quality and color reproduction against a measurable standard. One is about durability, the other about appearance. Neither addresses recyclability or fiber origin.",
+      "q": "What is the difference between ISTA testing and G7 color management?"
     },
     {
       "a": "Ask for a material composition statement per SKU, the FSC claim and certificate code, details of inks, coatings and any non-paper components, food-contact declarations where relevant, current ISO 9001 and SMETA evidence, transit-test reports, and a declaration that names the manufacturing site. Rules and thresholds differ by market and are still being defined in places, so confirm requirements with your compliance team.",
@@ -95,7 +95,7 @@
       "type": "list",
       "items": [
         "Management system: the same quality manual, inspection points and corrective-action process at both sites. The group's ISO 9001:2015 certification is stated for color boxes, color cartons and flexo cartons.",
-        "Color: a shared way of measuring and approving color. The group cites GMI certification in both lithographic and flexographic printing, and G7 color management, so a Pantone reference is judged against the same tolerance in either building.",
+        "Color: a shared way of measuring and approving color. The group cites G7 color management, so a Pantone reference is judged against the same tolerance in either building.",
         "Materials: the same FSC-certified paperboard sourcing policy and the same ink and coating choices, so the material declaration you receive does not depend on which site produced the run.",
         "Testing: transit testing to a recognised protocol at either site. The group reports ISTA-certified laboratory capability and ISTA-certified packaging staff, with drop, vibration, compression and environmental conditioning tests.",
         "Social compliance: audits under the same framework. The group cites SMETA-4P audits across its factories."
@@ -181,7 +181,7 @@
         [
           "Documentation",
           "FSC, ISO 9001, SMETA, ISTA lab on site",
-          "FSC, ISO 9001, SMETA, G7, GMI, ISTA testing"
+          "FSC, ISO 9001, SMETA, G7, ISTA testing"
         ]
       ],
       "type": "table",
@@ -236,7 +236,7 @@
       "type": "text"
     },
     {
-      "text": "What ISTA and GMI actually tell you",
+      "text": "What ISTA and G7 actually tell you",
       "type": "heading",
       "level": 2
     },
@@ -245,7 +245,7 @@
       "type": "text"
     },
     {
-      "text": "GMI is a print-quality and color-management certification. The group cites certification in lithographic printing, covering process and spot color, and in flexographic printing, covering direct-print corrugate and spot color. It gives you a defined way of measuring color, so the blue on your carton is judged the same way on every job. It says nothing about strength or recyclability.",
+      "text": "G7 is a print-quality and color-management method. The group cites a G7 Master Facility qualification. It gives you a defined way of measuring color, so the blue on your carton is judged the same way on every job. It says nothing about strength or recyclability.",
       "type": "text"
     },
     {

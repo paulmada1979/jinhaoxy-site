@@ -13,7 +13,7 @@
       "q": "Can one carton combine foil, spot UV and embossing?"
     },
     {
-      "a": "The factory lists G7 certified color management and GMI color proofing, and the group describes spectrophotometer-based Delta-E measurement against a reference. On your side, name spot colors rather than building them from CMYK, agree a physical color standard, and keep an approved press sheet or sample as the master for repeats.",
+      "a": "The factory lists G7 certified color management and G7 color proofing, and the group describes spectrophotometer-based Delta-E measurement against a reference. On your side, name spot colors rather than building them from CMYK, agree a physical color standard, and keep an approved press sheet or sample as the master for repeats.",
       "q": "How is color kept consistent between repeat orders?"
     },
     {
@@ -55,7 +55,7 @@
       "level": 2
     },
     {
-      "text": "Every carton starts as a structural drawing, the dieline. It sets the panels, flaps, glue area, crease lines and any windows, and it is built outwards from the product's dimensions. The group's in-house design team assists with structural engineering, dieline creation and visual artwork, and accepts artwork as Adobe Illustrator (.AI), print-ready PDF at 300 DPI minimum, or CDR files. Once artwork sits on the approved dieline, a color proof is made. The factory lists GMI color proofing and G7 certified color management, which give proof and press a shared, measurable target.",
+      "text": "Every carton starts as a structural drawing, the dieline. It sets the panels, flaps, glue area, crease lines and any windows, and it is built outwards from the product's dimensions. The group's in-house design team assists with structural engineering, dieline creation and visual artwork, and accepts artwork as Adobe Illustrator (.AI), print-ready PDF at 300 DPI minimum, or CDR files. Once artwork sits on the approved dieline, a color proof is made. The factory lists G7 color proofing and G7 certified color management, which give proof and press a shared, measurable target.",
       "type": "text"
     },
     {
@@ -214,7 +214,7 @@
       "level": 2
     },
     {
-      "text": "The factory lists GMI color proofing, ISTA transit testing and barcode traceability under quality control, with integrated ERP production tracking. The group describes incoming, in-process and outgoing quality control (IQC, IPQC, OQC), combining automated vision inspection with manual sampling, with third-party inspection support on request.",
+      "text": "The factory lists G7 color proofing, ISTA transit testing and barcode traceability under quality control, with integrated ERP production tracking. The group describes incoming, in-process and outgoing quality control (IQC, IPQC, OQC), combining automated vision inspection with manual sampling, with third-party inspection support on request.",
       "type": "text"
     },
     {
@@ -236,7 +236,7 @@
       "rows": [
         [
           "Pre-press and proofing",
-          "In-house structural and artwork design; GMI color proofing; G7 color management",
+          "In-house structural and artwork design; G7 color proofing; G7 color management",
           "Product size, carton style, artwork on the approved dieline, Pantone references, board and FSC claim",
           "Artwork on an outdated dieline; color approved on screen only"
         ],

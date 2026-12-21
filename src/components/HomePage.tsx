@@ -231,7 +231,7 @@ export default function HomePage({ page }: { page: PageData }) {
 
             {/* Trust pills */}
             <div className="flex flex-wrap justify-center gap-3 mt-8">
-              {["FSC®", "ISO 9001", "SMETA-4P", "GMI", "ISTA", "OEM & ODM"].map((cert) => (
+              {["FSC®", "ISO 9001", "SMETA-4P", "ISTA", "OEM & ODM"].map((cert) => (
                 <span
                   key={cert}
                   className="inline-flex items-center gap-1.5 px-4 py-2 bg-white border border-gray-200 rounded-full text-xs font-semibold text-gray-700 shadow-sm"

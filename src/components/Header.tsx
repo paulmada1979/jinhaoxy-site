@@ -231,7 +231,7 @@ export default function Header({
                                 {t("nav.certifications")}
                               </h4>
                               <p className="text-xs text-gray-500 leading-snug">
-                                FSC®, ISO, SMETA, GMI, G7®, ISTA and more
+                                FSC®, ISO, SMETA, G7®, ISTA and more
                               </p>
                             </div>
                           </div>
