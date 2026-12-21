@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { createPosthogServer } from "@/lib/posthog-server";
+import { logInquiry } from "@/lib/log-inquiry";
 
 interface ContactPayload {
   name?: string;
@@ -102,6 +103,18 @@ export async function POST(req: Request) {
     .filter(([, v]) => v)
     .map(([k, v]) => `${k}: ${v}`)
     .join("\n");
+
+  // Record the lead first, so it is kept even if the email fails to send.
+  // Vercel sets x-vercel-ip-country on every request.
+  await logInquiry({
+    name,
+    email,
+    company: body.company?.trim(),
+    product: [body.selectValue?.trim(), body.volume?.trim() && `qty: ${body.volume.trim()}`].filter(Boolean).join(" · ") || undefined,
+    landingPage: body.pageUrl?.trim(),
+    message,
+    country: req.headers.get("x-vercel-ip-country") || undefined,
+  });
 
   try {
     const res = await fetch("https://api.resend.com/emails", {
