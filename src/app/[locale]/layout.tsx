@@ -149,7 +149,7 @@ export default async function LocaleLayout({
         <Script
           src="https://analytics.ahrefs.com/analytics.js"
           data-key="90IQaAy5Zroo9hFcpVbL8A"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
         {/*
           Apollo.io website-visitor tracking (B2B de-anonymization → company-level).
