@@ -16,6 +16,25 @@ const SITE_NAME = "Jinhao Xinyuan Group";
 // instead of crashing on the dynamic content import below.
 export const dynamicParams = false;
 
+/** Title and description per language; both used to be English everywhere. */
+const META: Record<string, { title: string; description: string }> = {
+  en: {
+    title: `${SITE_NAME} — Premium Packaging Manufacturer`,
+    description:
+      "FSC® and ISO-certified packaging manufacturer. Corrugated boxes, folding cartons, rigid & gift boxes, labels and eco packaging. Vietnam & China factories.",
+  },
+  vi: {
+    title: "Nhà sản xuất bao bì cao cấp tại Việt Nam | Jinhao",
+    description:
+      "Nhà sản xuất bao bì đạt chứng nhận FSC® và ISO: thùng carton, hộp gấp, hộp cứng, nhãn và bao bì sinh thái. Nhà máy tại Việt Nam và Trung Quốc.",
+  },
+  zh: {
+    title: "越南高端包装制造商 | FSC® & ISO 认证 | 金昊新源",
+    description:
+      "FSC® 与 ISO 认证包装制造商：瓦楞盒、折叠彩盒、精装礼盒、标签与环保包装。越南与中国双工厂，支持定制规格与小批量。",
+  },
+};
+
 export async function generateMetadata({
   params,
 }: {
@@ -24,13 +43,12 @@ export async function generateMetadata({
   const { locale } = await params;
   const localePath = locale === "en" ? "/" : `/${locale}/`;
 
-  const description =
-    "FSC® and ISO-certified packaging manufacturer. Corrugated boxes, folding cartons, rigid & gift boxes, labels and eco packaging. Vietnam & China factories.";
+  const { title, description } = META[locale] ?? META.en;
 
   return {
     // `absolute` opts out of the layout's "%s | Jinhao Xinyuan Group" template
     // so the homepage title doesn't double the brand name.
-    title: { absolute: `${SITE_NAME} — Premium Packaging Manufacturer` },
+    title: { absolute: title },
     description,
     alternates: {
       canonical: `${SITE_URL}${localePath}`,
@@ -44,7 +62,7 @@ export async function generateMetadata({
     openGraph: {
       type: "website",
       url: `${SITE_URL}${localePath}`,
-      title: `${SITE_NAME} — Premium Packaging Manufacturer`,
+      title,
       description,
       locale: locale === "en" ? "en_US" : locale === "vi" ? "vi_VN" : "zh_CN",
       siteName: SITE_NAME,
@@ -52,7 +70,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: `${SITE_NAME} — Premium Packaging Manufacturer`,
+      title,
       description,
       images: ["/og-image.png"],
     },

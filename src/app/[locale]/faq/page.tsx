@@ -32,7 +32,7 @@ const COPY: Record<string, { title: string; description: string; h1: string }> =
     h1: "Câu hỏi thường gặp về bao bì",
   },
   zh: {
-    title: "包装定制常见问题：工厂、起订量、交期",
+    title: "包装定制常见问题：工厂、起订量、交期与打样 | 金昊新源",
     description:
       "采购常见问题解答：中国与越南工厂、认证、起订量、打样、印刷与表面工艺、生产交期、贸易条款与运输。",
     h1: "包装定制常见问题",
