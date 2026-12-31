@@ -25,7 +25,7 @@ const VI_SLUG_MAP: Record<string, string> = {
   "viet-nam-xinyuanjia": "vietnam-xinyuanjia",
   "nha-may-in-dong-quan-xinyuan": "dongguan-xinyuan-printing-factory",
   "hop-van-chuyen-thung-carton-xuat-khau": "shipping-boxes-export-cartons",
-  khay: "trays",
+  khay: "cardboard-trays-inserts",
   "hop-thu-thuong-mai-dien-tu": "e-commerce-mailer-boxes",
   "hop-qua-tang-cung-sang-trong": "luxury-rigid-gift-boxes",
   "hop-qua-lon": "large-gift-boxes",
@@ -80,6 +80,12 @@ const nextConfig: NextConfig = {
       });
     }
     r.push({ source: "/vi/nha-may-hai-duong/", destination: "/vi/factories/", permanent: true });
+
+    // /trays/ showed the same page as /cardboard-trays-inserts/ and nothing linked
+    // to it: two addresses competing for one search. Merged 2026-12-31.
+    for (const lp of ["", "/vi", "/zh"]) {
+      r.push({ source: `${lp}/trays/`, destination: `${lp}/cardboard-trays-inserts/`, permanent: true });
+    }
 
     // Vietnamese localized WP slugs → English slugs under /vi/
     for (const [vi, en] of Object.entries(VI_SLUG_MAP)) {

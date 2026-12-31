@@ -181,7 +181,7 @@ function renderPage(slug: string, page: PageData) {
   if (slug === "certifications") return <CertificationsPage />;
   if (slug === "shipping-boxes-export-cartons") return <ShippingBoxesPage />;
   if (slug === "e-commerce-mailer-boxes") return <MailerBoxesPage />;
-  if (slug === "cardboard-trays-inserts" || slug === "trays") return <TraysPage />;
+  if (slug === "cardboard-trays-inserts") return <TraysPage />;
   if (slug === "shelf-ready-packaging") return <ShelfReadyPage />;
   if (slug === "luxury-rigid-gift-boxes") return <LuxuryRigidPage />;
   if (slug === "custom-printed-gift-boxes") return <CustomPrintedPage />;

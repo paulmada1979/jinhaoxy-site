@@ -1,8 +1,9 @@
 import Link from "next/link";
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
+import { breadcrumbList, homeUrl, jsonLdString } from "@/lib/structured-data";
 import { getArticleData, getArticlesForLocale, type Locale } from "@/lib/blog";
 
 const SITE_URL = "https://jinhaoxy.com";
@@ -63,6 +64,11 @@ export default async function BlogIndex({
   setRequestLocale(locale);
   const prefix = locale === "en" ? "" : `/${locale}`;
   const articles = getArticlesForLocale(locale as Locale);
+  const t = await getTranslations({ locale, namespace: "nav" });
+  const crumbs = breadcrumbList([
+    [t("home"), homeUrl(locale)],
+    [t("blog"), `${homeUrl(locale)}blog/`],
+  ]);
 
   const eyebrow =
     locale === "vi" ? "Thông tin chuyên sâu" : locale === "zh" ? "洞察" : "Insights";
@@ -87,6 +93,7 @@ export default async function BlogIndex({
 
   return (
     <div>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(crumbs) }} />
       {/* Hero */}
       <section className="bg-gradient-to-br from-[#0d2340] to-[#1a3659] text-white">
         <div className="max-w-5xl mx-auto px-4 lg:px-6 py-20">

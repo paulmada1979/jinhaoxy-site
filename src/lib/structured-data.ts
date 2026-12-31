@@ -123,9 +123,8 @@ export const PRODUCT_PAGES: Record<string, ProductSource> = {
   },
 };
 
-// Legacy alias that renders the same component as cardboard-trays-inserts.
-// Gets Product schema but is not listed in the /products/ ItemList.
-const PRODUCT_ALIASES: Record<string, string> = { trays: "cardboard-trays-inserts" };
+/** Factory tour shown on /about-us/. */
+export const VIETNAM_TOUR_VIDEO_ID = "J_884K_jG6U";
 
 // Long-form, guide-style product pages that also carry Article markup
 // (Article.about -> the page's Product).
@@ -185,7 +184,38 @@ async function productNameAndDescription(
   return { name: t(`megamenu.${src.menuKey}`), description: t(`${src.ns}.heroDesc`) };
 }
 
-/** JSON-LD objects for a [slug] page. Empty array when the page has none. */
+// Pages with a visible FAQ that are not products: slug -> messages namespace.
+const FAQ_NAMESPACES: Record<string, string> = { "dongguan-xinyuan-printing-factory": "dongguanFactory" };
+
+/** FAQPage from the same faq1Q/faq1A... strings the page shows; undefined when it shows none. */
+function faqPage(t: Translator, url: string, locale: string, ns: string | undefined) {
+  if (!ns) return undefined;
+  const mainEntity = [];
+  for (let i = 1; t.has(`${ns}.faq${i}Q`) && t.has(`${ns}.faq${i}A`); i++) {
+    mainEntity.push({
+      "@type": "Question",
+      name: t(`${ns}.faq${i}Q`),
+      acceptedAnswer: { "@type": "Answer", text: t(`${ns}.faq${i}A`) },
+    });
+  }
+  if (mainEntity.length === 0) return undefined;
+  return { "@context": "https://schema.org", "@type": "FAQPage", "@id": `${url}#faq`, url, inLanguage: locale, mainEntity };
+}
+
+/** BreadcrumbList from [name, absolute url] pairs. */
+export function breadcrumbList(crumbs: [string, string][]): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: crumbs.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })),
+  };
+}
+
+export function homeUrl(locale: string): string {
+  return `${SITE_URL}${locale === "en" ? "" : `/${locale}`}/`;
+}
+
+/** JSON-LD objects for a [slug] page. */
 export async function buildPageJsonLd(
   locale: string,
   slug: string,
@@ -195,10 +225,32 @@ export async function buildPageJsonLd(
   const url = pageUrl(locale, slug);
   const out: Record<string, unknown>[] = [];
 
-  const productSlug = PRODUCT_ALIASES[slug] ?? slug;
-  const product = PRODUCT_PAGES[productSlug];
+  const product = PRODUCT_PAGES[slug];
+
+  const crumbs: [string, string][] = [[t("nav.home"), homeUrl(locale)]];
+  if (product) crumbs.push([t("nav.products"), pageUrl(locale, ITEM_LIST_SLUG)]);
+  crumbs.push([product && "menuKey" in product ? t(`megamenu.${product.menuKey}`) : page.title, url]);
+  out.push(breadcrumbList(crumbs));
+
+  const faq = faqPage(t, url, locale, FAQ_NAMESPACES[slug] ?? (product && "ns" in product ? product.ns : undefined));
+  if (faq) out.push(faq);
+
+  if (slug === "about-us") {
+    // The factory tour on YouTube. uploadDate = the publish date YouTube shows.
+    out.push({
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      name: t("about.vietnamBaseVideoTitle"),
+      description: t("about.vietnamBaseVideoCaption"),
+      thumbnailUrl: `https://i.ytimg.com/vi/${VIETNAM_TOUR_VIDEO_ID}/maxresdefault.jpg`,
+      uploadDate: "2025-11-12",
+      embedUrl: `https://www.youtube.com/embed/${VIETNAM_TOUR_VIDEO_ID}`,
+      publisher: ORG_REF,
+    });
+  }
+
   if (product) {
-    const { name, description } = await productNameAndDescription(t, locale, productSlug, product, page);
+    const { name, description } = await productNameAndDescription(t, locale, slug, product, page);
     const productId = `${url}#product`;
     out.push({
       "@context": "https://schema.org",
@@ -213,7 +265,7 @@ export async function buildPageJsonLd(
       offers: quoteOffer(locale),
     });
 
-    if (ARTICLE_PAGES.has(productSlug) && "ns" in product) {
+    if (ARTICLE_PAGES.has(slug) && "ns" in product) {
       out.push({
         "@context": "https://schema.org",
         "@type": "Article",

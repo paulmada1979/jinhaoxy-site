@@ -27,7 +27,7 @@ const ZH_SLUG_MAP: Record<string, string> = {
   "越南新源家": "vietnam-xinyuanjia",
   "东莞市鑫源印刷厂": "dongguan-xinyuan-printing-factory",
   "运输箱-出口纸箱": "shipping-boxes-export-cartons",
-  "托盘": "trays",
+  "托盘": "cardboard-trays-inserts",
   "电子商务邮寄包装盒": "e-commerce-mailer-boxes",
   "豪华硬质礼盒": "luxury-rigid-gift-boxes",
   "大礼盒": "large-gift-boxes",
