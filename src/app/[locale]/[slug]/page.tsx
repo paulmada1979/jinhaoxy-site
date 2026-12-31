@@ -1,4 +1,5 @@
 import type { Locale } from "@/lib/blog";
+import GoalSentence from "@/components/blog/GoalSentence";
 import GuideLinks from "@/components/blog/GuideLinks";
 import { GOAL_SLUG } from "@/lib/goal-links";
 import { notFound } from "next/navigation";
@@ -175,9 +176,17 @@ export default async function Page({
       ))}
       {renderPage(slug, page)}
       {slug === GOAL_SLUG && <GuideLinks locale={locale as Locale} />}
+      {RIGID_BOX_PRODUCTS.includes(slug) && (
+        <div className="max-w-7xl mx-auto px-4 lg:px-6 pt-10">
+          <GoalSentence slug={slug} locale={locale as Locale} />
+        </div>
+      )}
     </>
   );
 }
+
+// Rigid box products whose own template has no link to the rigid box page.
+const RIGID_BOX_PRODUCTS = ["custom-jewelry-gift-boxes", "cosmetic-gift-boxes"];
 
 function renderPage(slug: string, page: PageData) {
   if (slug === "contact-us") return <ContactPage page={page} />;
