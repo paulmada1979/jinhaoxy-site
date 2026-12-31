@@ -179,16 +179,16 @@ export default function Footer() {
           <div>
             <h4 className="font-bold text-gray-900 text-sm mb-4">{t("footer.followUs")}</h4>
             <div className="flex gap-2">
-              <a href="#" aria-label="Facebook" className="w-10 h-10 rounded bg-[#1877f2] hover:opacity-90 text-white flex items-center justify-center transition-opacity">
+              <a href="https://www.facebook.com/jinhaoxy/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="w-10 h-10 rounded bg-[#1877f2] hover:opacity-90 text-white flex items-center justify-center transition-opacity">
                 <FacebookIcon />
               </a>
-              <a href="#" aria-label="YouTube" className="w-10 h-10 rounded bg-[#ff0000] hover:opacity-90 text-white flex items-center justify-center transition-opacity">
+              <a href="https://www.youtube.com/@XinyuanjiaVietnamPackaging" target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="w-10 h-10 rounded bg-[#ff0000] hover:opacity-90 text-white flex items-center justify-center transition-opacity">
                 <YoutubeIcon />
               </a>
-              <a href="#" aria-label="LinkedIn" className="w-10 h-10 rounded bg-[#0a66c2] hover:opacity-90 text-white flex items-center justify-center transition-opacity">
+              <a href="https://www.linkedin.com/company/jinhaoxinyuan/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="w-10 h-10 rounded bg-[#0a66c2] hover:opacity-90 text-white flex items-center justify-center transition-opacity">
                 <LinkedinIcon />
               </a>
-              <a href="#" aria-label="Instagram" className="w-10 h-10 rounded bg-gray-900 hover:opacity-90 text-white flex items-center justify-center transition-opacity">
+              <a href="https://www.instagram.com/jinhaoxinyuan/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-10 h-10 rounded bg-gray-900 hover:opacity-90 text-white flex items-center justify-center transition-opacity">
                 <InstagramIcon />
               </a>
             </div>

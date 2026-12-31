@@ -129,7 +129,13 @@ export default async function LocaleLayout({
         addressCountry: "CN",
       },
     ],
-    sameAs: ["https://jinhaoxypackaging.en.alibaba.com/"],
+    sameAs: [
+      "https://jinhaoxypackaging.en.alibaba.com/",
+      "https://www.facebook.com/jinhaoxy/",
+      "https://www.youtube.com/@XinyuanjiaVietnamPackaging",
+      "https://www.linkedin.com/company/jinhaoxinyuan/",
+      "https://www.instagram.com/jinhaoxinyuan/",
+    ],
   };
 
   return (
