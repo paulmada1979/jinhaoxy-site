@@ -127,7 +127,7 @@ export const PRODUCT_PAGES: Record<string, ProductSource> = {
 export const VIETNAM_TOUR_VIDEO_ID = "J_884K_jG6U";
 
 // Long-form, guide-style product pages that also carry Article markup
-// (Article.about -> the page's Product).
+// (Article.about -> the page's Service).
 const ARTICLE_PAGES = new Set(["collapsible-gift-boxes-for-e-commerce-retail", "instructions-manuals"]);
 
 const ITEM_LIST_SLUG = "products";
@@ -135,21 +135,6 @@ const ITEM_LIST_SLUG = "products";
 export function pageUrl(locale: string, slug: string): string {
   const localePart = locale === "en" ? "" : `/${locale}`;
   return `${SITE_URL}${localePart}/${slug}/`;
-}
-
-function quoteOffer(locale: string) {
-  return {
-    "@type": "Offer",
-    availability: "https://schema.org/PreOrder",
-    itemCondition: "https://schema.org/NewCondition",
-    url: pageUrl(locale, "contact-us"),
-    seller: ORG_REF,
-    priceSpecification: {
-      "@type": "PriceSpecification",
-      priceCurrency: "USD",
-      description: "Price on request",
-    },
-  };
 }
 
 type Translator = Awaited<ReturnType<typeof getTranslations>>;
@@ -254,15 +239,17 @@ export async function buildPageJsonLd(
     const productId = `${url}#product`;
     out.push({
       "@context": "https://schema.org",
-      "@type": "Product",
+      // Made to order, so a Service. No schema.org Product here: Google rejects a Product without a price, review or rating
+      // (critical error in Search Console, also with a "price on request" Offer), and we publish none.
+      "@type": "Service",
       "@id": productId,
       name,
       ...(description ? { description } : {}),
       url,
       image: `${SITE_URL}${product.image}`,
       brand: { "@type": "Brand", name: ORG_NAME },
-      manufacturer: ORG_REF,
-      offers: quoteOffer(locale),
+      provider: ORG_REF,
+      serviceType: "Custom packaging manufacturing",
     });
 
     if (ARTICLE_PAGES.has(slug) && "ns" in product) {
