@@ -23,9 +23,9 @@ const AUTHOR = "Jinhao Xinyuan Group editorial team";
 export const articleMeta = {
   slug: "vietnam-packaging-manufacturers-us-tariff-guide",
   title:
-    "Vietnam Packaging Manufacturers: US Tariff-Free Guide (2026)",
+    "Vietnam Packaging Manufacturers: US Tariff Guide (2026)",
   description:
-    "How US importers save 25–30% on packaging by sourcing from Vietnam instead of China. Tariff math, certifications, lead times, and a vetting checklist.",
+    "What US importers pay on packaging from Vietnam and China since July 2026: Section 301 math, certifications, lead times and a vetting checklist.",
   publishedAt: PUBLISHED_AT,
   updatedAt: UPDATED_AT,
   readingMin: READING_MIN,
