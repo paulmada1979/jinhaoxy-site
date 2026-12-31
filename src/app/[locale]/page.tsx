@@ -1,3 +1,5 @@
+import type { Locale } from "@/lib/blog";
+import GuideLinks from "@/components/blog/GuideLinks";
 import HomePage from "@/components/HomePage";
 import { setRequestLocale } from "next-intl/server";
 import { hasLocale } from "next-intl";
@@ -105,6 +107,7 @@ export default async function Home({
         dangerouslySetInnerHTML={{ __html: jsonLdString(websiteSchema) }}
       />
       <HomePage page={page} />
+      <GuideLinks locale={locale as Locale} />
     </>
   );
 }

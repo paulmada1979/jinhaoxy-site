@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import GoalSentence from "@/components/blog/GoalSentence";
 import { useLocale } from "next-intl";
 import {
   ArrowRight,
@@ -200,6 +201,7 @@ export default function VietnamPackagingTariffGuide() {
       {/* Article body */}
       <div className="max-w-4xl mx-auto px-4 lg:px-6 py-16">
         <div className="prose prose-lg max-w-none prose-headings:scroll-mt-20">
+          <GoalSentence slug={articleMeta.slug} locale="en" />
           {/* Section 1 */}
           <h2 className="text-3xl font-bold text-gray-900 mt-0 mb-5">
             Why are US packaging buyers switching to Vietnam in 2026?

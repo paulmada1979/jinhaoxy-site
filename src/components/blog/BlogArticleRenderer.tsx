@@ -1,3 +1,4 @@
+import GoalSentence from "@/components/blog/GoalSentence";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -366,6 +367,7 @@ export default function BlogArticleRenderer({ article, locale }: Props) {
           <p className="text-lg text-gray-700 leading-relaxed mb-8 font-medium">
             {article.description}
           </p>
+          <GoalSentence slug={article.slug} locale={locale} />
           {article.blocks.map((block, i) => (
             <Block key={i} block={block} />
           ))}

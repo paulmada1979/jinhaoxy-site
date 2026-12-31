@@ -1,3 +1,6 @@
+import type { Locale } from "@/lib/blog";
+import GuideLinks from "@/components/blog/GuideLinks";
+import { GOAL_SLUG } from "@/lib/goal-links";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
@@ -171,6 +174,7 @@ export default async function Page({
         />
       ))}
       {renderPage(slug, page)}
+      {slug === GOAL_SLUG && <GuideLinks locale={locale as Locale} />}
     </>
   );
 }
