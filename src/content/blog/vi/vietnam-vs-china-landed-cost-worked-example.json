@@ -3,7 +3,7 @@
   "title": "Bao bì VN vs TQ: Ví dụ tính chi phí nhập kho (2026)",
   "description": "So sánh chi phí nhập kho 50.000 thùng carton gấp từ Trung Quốc và Việt Nam — số liệu thực, phép tính có cơ sở, chênh lệch 21% có thể tái lập.",
   "publishedAt": "2026-05-08",
-  "updatedAt": "2026-05-08",
+  "updatedAt": "2026-12-31",
   "readingMin": 8,
   "author": "Nhóm biên tập Tập đoàn Jinhao Xinyuan",
   "category": "Phân tích chi phí",
@@ -15,7 +15,13 @@
       "type": "callout",
       "variant": "stat",
       "title": "Phiên bản 90 giây",
-      "body": "Đối với một SKU thùng carton gấp 50.000 chiếc, tìm nguồn cung ứng từ một nhà máy Việt Nam thay vì một nhà máy Trung Quốc tương đương sẽ giảm chi phí nhập cảnh từ khoảng 31.283 USD xuống còn 24.551 USD - giảm 21,5%, tương đương 6.732 USD cho mỗi lô hàng. Với bốn lô hàng một năm, tỷ suất lợi nhuận thu hồi là 26.928 đô la. Trình điều khiển gần như hoàn toàn là lớp thuế quan của Mục 301; mọi thứ khác (FOB nhà máy, vận chuyển hàng hóa, phí) nằm trong vòng vài điểm phần trăm."
+      "body": "Đối với một SKU thùng carton gấp 50.000 chiếc, tìm nguồn cung ứng từ một nhà máy Việt Nam thay vì một nhà máy Trung Quốc tương đương sẽ giảm chi phí nhập cảnh từ khoảng 34.096 USD xuống còn 27.176 USD - giảm 20,3%, tương đương 6.920 USD cho mỗi lô hàng. Với bốn lô hàng một năm, tỷ suất lợi nhuận thu hồi là 27.680 đô la. Trình điều khiển gần như hoàn toàn là mức thuế Mục 301 25% dành cho Trung Quốc (đã tính cả mức 12,5% mà hai xuất xứ cùng chịu từ tháng 7/2026); mọi thứ khác (FOB nhà máy, vận chuyển hàng hóa, phí) nằm trong vòng vài điểm phần trăm."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Cập nhật 31/12/2026: hàng Việt Nam nay cũng chịu thuế Mục 301",
+      "body": "Từ ngày 24/7/2026, Hoa Kỳ áp thêm thuế Mục 301 ở mức 12,5% đối với sản phẩm của Việt Nam, theo biện pháp về lao động cưỡng bức (91 FR 47318). Bao bì giấy không nằm trong danh sách miễn trừ. Hàng Trung Quốc cũng chịu mức 12,5% này, cộng thêm mức thuế 25% trước đây dành riêng cho Trung Quốc. Vì vậy hàng Việt Nam vẫn tránh được lớp thuế 25%, nhưng không được miễn thuế. Một mức thuế bổ sung khác đối với Việt Nam đang được đề xuất và chưa có hiệu lực. Hãy xác nhận thuế suất hiện hành với đại lý hải quan trước khi đặt hàng."
     },
     {
       "type": "heading",
@@ -89,6 +95,12 @@
           "$5,625"
         ],
         [
+          "Thuế Mục 301 về lao động cưỡng bức (12,5%, từ tháng 7/2026)",
+          "$2,813",
+          "$2,625",
+          "$188"
+        ],
+        [
           "MPF + HMF",
           "108 đô la",
           "101 đô la",
@@ -108,15 +120,15 @@
         ],
         [
           "Tổng chi phí nhập cảng (mỗi lô hàng)",
-          "$31,283",
-          "$24,551",
-          "$6,732"
+          "$34,096",
+          "$27,176",
+          "$6,920"
         ],
         [
           "Chi phí trên mỗi đơn vị đất đai",
-          "0,626 US$",
-          "0,491 US$",
-          "0,135 US$"
+          "0,682 US$",
+          "0,544 US$",
+          "0,138 US$"
         ]
       ],
       "caption": "Ví dụ làm việc, container 40HQ đơn, giá cước đầu năm 2026. Số của bạn sẽ khác nhau — xem \"Cách lập mô hình SKU của riêng bạn\" bên dưới."
@@ -191,7 +203,7 @@
         "Lấy hóa đơn vận chuyển hàng hóa cho cùng một lô hàng để nhận giá cước đường biển thực của bạn trên mỗi container, cộng với bất kỳ THC, ISF và phí lưu kho nào gặp phải.",
         "Thêm môi giới và vận tải đường bộ nội địa từ hóa đơn 3PL hoặc nhà môi giới của bạn.",
         "Tổng tất cả thành chi phí cập bến cho mỗi lô hàng và trên mỗi đơn vị. Đó là cơ sở của bạn.",
-        "Yêu cầu báo giá Việt Nam trên cùng một thông số kỹ thuật SKU. Áp dụng cùng một phép toán MFN, MPF, HMF (Mục 301 giảm xuống không). Thêm ước tính phí vận chuyển hàng hóa 300–500 đô la và cùng một dịch vụ môi giới / vận tải đường bộ.",
+        "Yêu cầu báo giá Việt Nam trên cùng một thông số kỹ thuật SKU. Áp dụng cùng một phép toán MFN, MPF, HMF (mức 25% dành cho Trung Quốc giảm xuống không, mức 12,5% vẫn giữ). Thêm ước tính phí vận chuyển hàng hóa 300–500 đô la và cùng một dịch vụ môi giới / vận tải đường bộ.",
         "So sánh tổng số. Nếu chi phí nhập kho ở Việt Nam thấp hơn 12-15%, công tắc hầu như luôn được sử dụng, ngay cả sau khi có chi phí quản lý thay đổi. Dưới 8%, hãy xem xét kỹ hơn liệu sự gián đoạn của nhà cung cấp có xứng đáng hay không."
       ]
     },
@@ -219,7 +231,7 @@
     },
     {
       "q": "Ví dụ đã làm thay đổi bao nhiêu nếu tôi sử dụng container 20 feet thay vì 40HQ?",
-      "a": "Chi phí vận chuyển hàng hóa giảm khoảng một nửa; mọi thứ khác gần như giữ nguyên. Tỷ lệ phần trăm chênh lệch giữa Trung Quốc và Việt Nam trở nên nhỏ hơn một chút (vì vận chuyển hàng hóa chiếm tỷ trọng lớn hơn trong tổng số), nhưng mức tiết kiệm tuyệt đối theo Mục 301 không thay đổi. Bạn sẽ thấy Việt Nam rẻ hơn 17-19% trên 20ft thay vì 21,5% trên 40HQ."
+      "a": "Chi phí vận chuyển hàng hóa giảm khoảng một nửa; mọi thứ khác gần như giữ nguyên. Tỷ lệ phần trăm chênh lệch giữa Trung Quốc và Việt Nam trở nên nhỏ hơn một chút (vì vận chuyển hàng hóa chiếm tỷ trọng lớn hơn trong tổng số), nhưng mức tiết kiệm tuyệt đối theo Mục 301 không thay đổi. Bạn sẽ thấy Việt Nam rẻ hơn 17-19% trên 20ft thay vì 20,3% trên 40HQ."
     },
     {
       "q": "Toán học có thay đổi nếu tôi sử dụng thuật ngữ DDP thay vì FOB không?",
@@ -234,7 +246,7 @@
     },
     {
       "slug": "vietnam-packaging-manufacturers-us-tariff-guide",
-      "label": "Hướng dẫn người mua miễn thuế bao bì Việt Nam đầy đủ",
+      "label": "Hướng dẫn đầy đủ về thuế bao bì Việt Nam cho người mua Mỹ",
       "kind": "blog"
     },
     {

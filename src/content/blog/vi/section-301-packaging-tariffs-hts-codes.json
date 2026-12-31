@@ -3,7 +3,7 @@
   "title": "Mục 301 Thuế bao bì: Mã HTS & Lối thoát Việt Nam (2026)",
   "description": "Phân tích mua sắm: mã HTS bao bì nào chịu thuế quan Mục 301, mức giá hiện hành, mã được miễn và cách nhập khẩu xuất xứ Việt Nam tránh hoàn toàn.",
   "publishedAt": "2026-05-04",
-  "updatedAt": "2026-05-04",
+  "updatedAt": "2026-12-31",
   "readingMin": 7,
   "author": "Nhóm biên tập Tập đoàn Jinhao Xinyuan",
   "category": "Hướng dẫn thuế quan",
@@ -15,7 +15,13 @@
       "type": "callout",
       "variant": "stat",
       "title": "Phiên bản 90 giây",
-      "body": "Hầu hết các bao bì từ Trung Quốc đều có mức thuế 25% theo Mục 301 xếp chồng lên trên mức thuế cơ bản MFN. Bao bì có xuất xứ Việt Nam hoàn toàn nằm ngoài Mục 301. Toán học không thay đổi nhiều theo mã HTS - điều thay đổi là quốc gia xuất xứ và đó là đòn bẩy mà người mua thực sự có."
+      "body": "Hầu hết các bao bì từ Trung Quốc đều có mức thuế 25% theo Mục 301 xếp chồng lên trên mức thuế cơ bản MFN. Bao bì xuất xứ Việt Nam không chịu mức thuế 25% dành cho Trung Quốc, nhưng từ tháng 7/2026 cả hai xuất xứ đều chịu thêm 12,5%. Toán học không thay đổi nhiều theo mã HTS - điều thay đổi là quốc gia xuất xứ và đó là đòn bẩy mà người mua thực sự có."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Cập nhật 31/12/2026: hàng Việt Nam nay cũng chịu thuế Mục 301",
+      "body": "Từ ngày 24/7/2026, Hoa Kỳ áp thêm thuế Mục 301 ở mức 12,5% đối với sản phẩm của Việt Nam, theo biện pháp về lao động cưỡng bức (91 FR 47318). Bao bì giấy không nằm trong danh sách miễn trừ. Hàng Trung Quốc cũng chịu mức 12,5% này, cộng thêm mức thuế 25% trước đây dành riêng cho Trung Quốc. Vì vậy hàng Việt Nam vẫn tránh được lớp thuế 25%, nhưng không được miễn thuế. Một mức thuế bổ sung khác đối với Việt Nam đang được đề xuất và chưa có hiệu lực. Hãy xác nhận thuế suất hiện hành với đại lý hải quan trước khi đặt hàng."
     },
     {
       "type": "heading",
@@ -28,7 +34,7 @@
     },
     {
       "type": "text",
-      "text": "Quan trọng: Mục 301 đính kèm với quốc gia xuất xứ, không phải quốc gia giao hàng. Một hộp được sản xuất tại Việt Nam từ bìa cứng Việt Nam có xuất xứ từ Việt Nam và nằm ngoài Mục 301 - ngay cả khi nó được vận chuyển qua Hồng Kông. Một hộp được sản xuất tại Trung Quốc và chỉ được đóng gói lại tại Việt Nam vẫn có xuất xứ từ Trung Quốc và vẫn phải tuân theo Mục 301."
+      "text": "Quan trọng: Mục 301 đính kèm với quốc gia xuất xứ, không phải quốc gia giao hàng. Một hộp được sản xuất tại Việt Nam từ bìa cứng Việt Nam có xuất xứ từ Việt Nam và nằm ngoài các danh sách Mục 301 dành cho Trung Quốc - ngay cả khi nó được vận chuyển qua Hồng Kông. Một hộp được sản xuất tại Trung Quốc và chỉ được đóng gói lại tại Việt Nam vẫn có xuất xứ từ Trung Quốc và vẫn phải tuân theo Mục 301."
     },
     {
       "type": "callout",
@@ -117,7 +123,7 @@
       "type": "cta",
       "href": "/cardboard-trays-inserts/",
       "title": "Khay và miếng chèn carton (HTS 4819.40)",
-      "body": "Khay và miếng chèn bằng bìa cứng sản xuất tại Việt Nam — cùng nhóm phân loại HTS, miễn thuế cho người mua Mỹ."
+      "body": "Khay và miếng chèn bằng bìa cứng sản xuất tại Việt Nam — cùng nhóm phân loại HTS, không chịu mức thuế 25% dành cho Trung Quốc."
     },
     {
       "type": "heading",
@@ -169,12 +175,12 @@
     },
     {
       "type": "text",
-      "text": "Đối với khách hàng của chúng tôi chuyển đổi SKU sóng khối lượng lớn từ nhà cung cấp khu vực Thượng Hải sang nhà máy Bắc Ninh của chúng tôi, mức giảm chi phí nhập kho điển hình là 20–28% - được thúc đẩy gần như hoàn toàn bởi việc loại bỏ lớp Mục 301."
+      "text": "Đối với khách hàng của chúng tôi chuyển đổi SKU sóng khối lượng lớn từ nhà cung cấp khu vực Thượng Hải sang nhà máy Bắc Ninh của chúng tôi, mức giảm chi phí nhập kho điển hình là 20–28% - được thúc đẩy gần như hoàn toàn bởi việc loại bỏ mức thuế 25% dành cho Trung Quốc."
     },
     {
       "type": "cta",
       "href": "/blog/vietnam-packaging-manufacturers-us-tariff-guide/",
-      "title": "Hướng dẫn người mua miễn thuế bao bì Việt Nam đầy đủ",
+      "title": "Hướng dẫn đầy đủ về thuế bao bì Việt Nam cho người mua Mỹ",
       "body": "Tiêu chuẩn chứng nhận, so sánh MOQ, thời gian giao hàng và danh sách kiểm tra 10 điểm cho người mua lần đầu tại Việt Nam."
     },
     {
@@ -184,7 +190,7 @@
     },
     {
       "type": "text",
-      "text": "Mục 301 chỉ là một trong số các chế độ thuế nhập khẩu của Hoa Kỳ. Mức thuế đầy đủ đối với một hàng nhập khẩu nhất định có thể bao gồm thuế suất cơ bản MFN, Mục 301 (dành riêng cho Trung Quốc), Mục 232 (thép và nhôm - thường không bao bì), thuế tự vệ Mục 201 (hiện là pin mặt trời và máy giặt - không bao bì) và thuế chống bán phá giá hoặc đối kháng theo trường hợp cụ thể. Đối với bao bì có nguồn gốc từ Trung Quốc, Mục 301 là động lực chi phí chủ đạo và việc loại bỏ nó thông qua thay đổi quốc gia xuất xứ là động thái đòn bẩy cao nhất duy nhất dành cho người mua Hoa Kỳ."
+      "text": "Mục 301 chỉ là một trong số các chế độ thuế nhập khẩu của Hoa Kỳ. Mức thuế đầy đủ đối với một hàng nhập khẩu nhất định có thể bao gồm thuế suất cơ bản MFN, Mục 301 (các danh sách dành cho Trung Quốc, cộng với mức 12,5% áp dụng cho nhiều nước từ tháng 7/2026), Mục 232 (thép và nhôm - thường không bao bì), thuế tự vệ Mục 201 (hiện là pin mặt trời và máy giặt - không bao bì) và thuế chống bán phá giá hoặc đối kháng theo trường hợp cụ thể. Đối với bao bì có nguồn gốc từ Trung Quốc, Mục 301 là động lực chi phí chủ đạo và việc loại bỏ nó thông qua thay đổi quốc gia xuất xứ là động thái đòn bẩy cao nhất duy nhất dành cho người mua Hoa Kỳ."
     },
     {
       "type": "callout",
@@ -204,7 +210,7 @@
     },
     {
       "q": "Nguồn cung ứng từ Mexico có tránh Mục 301 giống như cách Việt Nam làm không?",
-      "a": "Có đối với mục đích xuất xứ - Hàng hóa có xuất xứ từ Mexico không phải tuân theo Mục 301 của Trung Quốc. Nhưng các nhà máy sản xuất bao bì Mexico không có lợi thế về chi phí hoặc công suất mà Việt Nam cung cấp cho bao bì B2B khối lượng lớn. Đối với hầu hết các chương trình hộp gấp, sóng và hộp quà cứng, Việt Nam rẻ hơn 15-25% so với Mexico với thông số kỹ thuật tương đương."
+      "a": "Có đối với mục đích xuất xứ - Hàng hóa có xuất xứ từ Mexico không phải tuân theo Mục 301 của Trung Quốc. Từ tháng 7/2026 có thêm một mức thuế Mục 301 riêng: 12,5% đối với Việt Nam và 10% đối với Mexico, trừ hàng được miễn thuế theo USMCA. Nhưng các nhà máy sản xuất bao bì Mexico không có lợi thế về chi phí hoặc công suất mà Việt Nam cung cấp cho bao bì B2B khối lượng lớn. Đối với hầu hết các chương trình hộp gấp, sóng và hộp quà cứng, Việt Nam rẻ hơn 15-25% so với Mexico với thông số kỹ thuật tương đương."
     },
     {
       "q": "Còn bao bì vận chuyển xung quanh một sản phẩm nhập khẩu thì sao?",
@@ -214,7 +220,7 @@
   "related": [
     {
       "slug": "vietnam-packaging-manufacturers-us-tariff-guide",
-      "label": "Các nhà sản xuất bao bì Việt Nam: Giải pháp thay thế miễn thuế cho Trung Quốc (Hướng dẫn nền tảng)",
+      "label": "Hướng dẫn đầy đủ về thuế bao bì Việt Nam cho người mua Mỹ",
       "kind": "blog"
     },
     {

@@ -3,7 +3,7 @@
   "title": "Section 301 Packaging Tariffs: HTS Codes & Vietnam Fix",
   "description": "A procurement-focused breakdown of packaging HTS codes that carry Section 301 tariffs, current rates, exemptions, and how Vietnam-origin avoids them.",
   "publishedAt": "2026-05-04",
-  "updatedAt": "2026-05-04",
+  "updatedAt": "2026-12-31",
   "readingMin": 7,
   "author": "Jinhao Xinyuan Group editorial team",
   "category": "Tariff guide",
@@ -15,7 +15,13 @@
       "type": "callout",
       "variant": "stat",
       "title": "The 90-second version",
-      "body": "Most packaging from China carries a 25% Section 301 tariff stacked on top of the MFN base rate. Vietnam-origin packaging falls outside Section 301 entirely. The math doesn't change much by HTS code — what changes is the country of origin, and that's the lever buyers actually have."
+      "body": "Most packaging from China carries a 25% Section 301 tariff stacked on top of the MFN base rate. Vietnam-origin packaging falls outside that 25% China duty, but since July 2026 both origins pay an extra 12.5%. The math doesn't change much by HTS code — what changes is the country of origin, and that's the lever buyers actually have."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Update, 31 December 2026: Vietnam now pays a Section 301 duty too",
+      "body": "Since 24 July 2026 the US charges an additional 12.5% Section 301 duty on products of Vietnam, under the forced-labor action (91 FR 47318). Paper packaging is not on the exemption list. Goods from China pay the same 12.5% on top of the older 25% China duty, so Vietnam still avoids that 25% layer, but it is not tariff-free. A further duty on Vietnam is proposed and not in force. Confirm the current rate with your customs broker before you order."
     },
     {
       "type": "heading",
@@ -28,7 +34,7 @@
     },
     {
       "type": "text",
-      "text": "Important: Section 301 attaches to country of origin, not country of shipment. A box manufactured in Vietnam from Vietnamese paperboard is Vietnam-origin and falls outside Section 301 — even if it ships through Hong Kong. A box manufactured in China and merely repackaged in Vietnam is still China-origin and still subject to Section 301."
+      "text": "Important: Section 301 attaches to country of origin, not country of shipment. A box manufactured in Vietnam from Vietnamese paperboard is Vietnam-origin and falls outside the China Section 301 lists — even if it ships through Hong Kong. A box manufactured in China and merely repackaged in Vietnam is still China-origin and still subject to Section 301."
     },
     {
       "type": "callout",
@@ -117,7 +123,7 @@
       "type": "cta",
       "href": "/cardboard-trays-inserts/",
       "title": "Cardboard trays & inserts (HTS 4819.40)",
-      "body": "Custom paperboard trays and inserts manufactured in Vietnam — same HTS classification family, tariff-free for US buyers."
+      "body": "Custom paperboard trays and inserts manufactured in Vietnam — same HTS classification family, outside the 25% China duty."
     },
     {
       "type": "heading",
@@ -169,12 +175,12 @@
     },
     {
       "type": "text",
-      "text": "For our customers switching a high-volume corrugated SKU from a Shanghai-area supplier to our Bac Ninh factory, the typical landed cost reduction is 20–28% — driven almost entirely by the removal of the Section 301 layer."
+      "text": "For our customers switching a high-volume corrugated SKU from a Shanghai-area supplier to our Bac Ninh factory, the typical landed cost reduction is 20–28% — driven almost entirely by the removal of the 25% China duty."
     },
     {
       "type": "cta",
       "href": "/blog/vietnam-packaging-manufacturers-us-tariff-guide/",
-      "title": "The full Vietnam packaging tariff-free buyer's guide",
+      "title": "The full Vietnam packaging tariff guide for US buyers",
       "body": "Cert standards, MOQ comparison, lead times, and a 10-point vetting checklist for first-time Vietnam buyers."
     },
     {
@@ -184,7 +190,7 @@
     },
     {
       "type": "text",
-      "text": "Section 301 is just one of several US import tariff regimes. The full duty stack on a given import can include the MFN base rate, Section 301 (China-specific), Section 232 (steel and aluminum — usually not packaging), Section 201 safeguard tariffs (currently solar cells and washers — not packaging), and case-specific anti-dumping or countervailing duties. For Chinese-origin packaging, Section 301 is the dominant cost driver, and removing it via a country-of-origin change is the single highest-leverage move available to a US buyer."
+      "text": "Section 301 is just one of several US import tariff regimes. The full duty stack on a given import can include the MFN base rate, Section 301 (the China lists, plus the 12.5% duty that has applied to many countries since July 2026), Section 232 (steel and aluminum — usually not packaging), Section 201 safeguard tariffs (currently solar cells and washers — not packaging), and case-specific anti-dumping or countervailing duties. For Chinese-origin packaging, Section 301 is the dominant cost driver, and removing it via a country-of-origin change is the single highest-leverage move available to a US buyer."
     },
     {
       "type": "callout",
@@ -204,7 +210,7 @@
     },
     {
       "q": "Does sourcing from Mexico avoid Section 301 the same way Vietnam does?",
-      "a": "Yes for origin purposes — Mexico-origin goods are not subject to China Section 301. But Mexican packaging factories don't have the cost or capacity advantage Vietnam offers for high-volume B2B packaging. For most folding carton, corrugated, and rigid gift box programs, Vietnam runs 15–25% cheaper than Mexico for comparable specs."
+      "a": "Yes for origin purposes — Mexico-origin goods are not subject to China Section 301. Since July 2026 a separate Section 301 duty applies: 12.5% on Vietnam, and 10% on Mexico except for goods that enter duty-free under USMCA. But Mexican packaging factories don't have the cost or capacity advantage Vietnam offers for high-volume B2B packaging. For most folding carton, corrugated, and rigid gift box programs, Vietnam runs 15–25% cheaper than Mexico for comparable specs."
     },
     {
       "q": "What about the packaging that ships around an imported product?",
@@ -214,7 +220,7 @@
   "related": [
     {
       "slug": "vietnam-packaging-manufacturers-us-tariff-guide",
-      "label": "Vietnam Packaging Manufacturers: Tariff-Free Alternative to China (Cornerstone Guide)",
+      "label": "The full Vietnam packaging tariff guide for US buyers",
       "kind": "blog"
     },
     {

@@ -3,7 +3,7 @@
   "title": "Vietnam vs China Packaging: Landed-Cost Worked Example",
   "description": "Line-by-line landed-cost comparison for a 50,000-unit folding carton run, China vs Vietnam — real numbers, real freight, a 21% delta you can replicate.",
   "publishedAt": "2026-05-08",
-  "updatedAt": "2026-05-08",
+  "updatedAt": "2026-12-31",
   "readingMin": 8,
   "author": "Jinhao Xinyuan Group editorial team",
   "category": "Cost analysis",
@@ -15,7 +15,13 @@
       "type": "callout",
       "variant": "stat",
       "title": "The 90-second version",
-      "body": "For a 50,000-unit folding carton SKU, sourcing from a Vietnamese factory instead of a comparable Chinese one drops the all-in landed cost from roughly $31,283 to $24,551 — a 21.5% reduction, or $6,732 per shipment. At four shipments a year that's $26,928 in recovered margin. The driver is almost entirely the Section 301 tariff layer; everything else (factory FOB, freight, fees) is within a few percentage points."
+      "body": "For a 50,000-unit folding carton SKU, sourcing from a Vietnamese factory instead of a comparable Chinese one drops the all-in landed cost from roughly $34,096 to $27,176 — a 20.3% reduction, or $6,920 per shipment. At four shipments a year that's $27,680 in recovered margin. The driver is almost entirely the 25% China Section 301 duty; the 12.5% duty that both origins have paid since July 2026 is included; everything else (factory FOB, freight, fees) is within a few percentage points."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Update, 31 December 2026: Vietnam now pays a Section 301 duty too",
+      "body": "Since 24 July 2026 the US charges an additional 12.5% Section 301 duty on products of Vietnam, under the forced-labor action (91 FR 47318). Paper packaging is not on the exemption list. Goods from China pay the same 12.5% on top of the older 25% China duty, so Vietnam still avoids that 25% layer, but it is not tariff-free. A further duty on Vietnam is proposed and not in force. Confirm the current rate with your customs broker before you order."
     },
     {
       "type": "heading",
@@ -89,6 +95,12 @@
           "$5,625"
         ],
         [
+          "Section 301 forced-labor duty (12.5%, since July 2026)",
+          "$2,813",
+          "$2,625",
+          "$188"
+        ],
+        [
           "MPF + HMF",
           "$108",
           "$101",
@@ -108,15 +120,15 @@
         ],
         [
           "Total landed cost (per shipment)",
-          "$31,283",
-          "$24,551",
-          "$6,732"
+          "34.096",
+          "27.176",
+          "6.920"
         ],
         [
           "Per-unit landed cost",
-          "$0.626",
-          "$0.491",
-          "$0.135"
+          "$0.682",
+          "$0.544",
+          "$0.138"
         ]
       ],
       "caption": "Worked example, single 40HQ container, early 2026 rates. Your numbers will vary — see \"How to model your own SKU\" below."
@@ -191,7 +203,7 @@
         "Pull the freight invoices for the same shipments to get your real ocean rate per container, plus any THC, ISF, and demurrage that hit.",
         "Add brokerage and inland trucking from your 3PL or broker invoices.",
         "Sum it all into a per-shipment and per-unit landed cost. That's your baseline.",
-        "Request a Vietnam quote on the same SKU spec. Apply the same MFN, MPF, HMF math (Section 301 drops to zero). Add a $300–500 freight premium estimate and the same brokerage/trucking.",
+        "Request a Vietnam quote on the same SKU spec. Apply the same MFN, MPF, HMF math (the 25% China duty drops to zero, the 12.5% stays). Add a $300–500 freight premium estimate and the same brokerage/trucking.",
         "Compare totals. If the Vietnam landed cost is more than 12–15% lower, the switch almost always pencils out, even after change-management costs. Below 8%, look harder at whether the supplier disruption is worth it."
       ]
     },
@@ -219,7 +231,7 @@
     },
     {
       "q": "How much does the worked example change if I use a 20-foot container instead of a 40HQ?",
-      "a": "The freight cost roughly halves; everything else stays roughly the same. The percentage delta between China and Vietnam becomes slightly smaller (because freight is a bigger share of the total), but the absolute Section 301 saving is unchanged. You'd see Vietnam come out 17–19% cheaper on a 20ft instead of 21.5% on a 40HQ."
+      "a": "The freight cost roughly halves; everything else stays roughly the same. The percentage delta between China and Vietnam becomes slightly smaller (because freight is a bigger share of the total), but the absolute Section 301 saving is unchanged. You'd see Vietnam come out 17–19% cheaper on a 20ft instead of 20.3% on a 40HQ."
     },
     {
       "q": "Does the math change if I use DDP terms instead of FOB?",
@@ -234,7 +246,7 @@
     },
     {
       "slug": "vietnam-packaging-manufacturers-us-tariff-guide",
-      "label": "The full Vietnam packaging tariff-free buyer's guide",
+      "label": "The full Vietnam packaging tariff guide for US buyers",
       "kind": "blog"
     },
     {

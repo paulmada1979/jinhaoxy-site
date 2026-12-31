@@ -264,7 +264,7 @@ export default function InstructionsPage() {
             ))}
           </div>
           <div className="flex flex-wrap justify-center gap-2 mt-10">
-            {["CE", "FDA", "MDR 2017/745", "REACH", "RoHS", "UKCA", "ISO 9001", "ISO 14001", "G7®", "FSC®"].map((c) => (
+            {["CE", "FDA", "MDR 2017/745", "REACH", "RoHS", "UKCA", "ISO 9001", "G7®", "FSC®"].map((c) => (
               <span
                 key={c}
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-white/10 border border-white/20 rounded-full text-xs font-semibold text-white"

@@ -3,7 +3,7 @@
   "title": "Vietnam vs Mexico vs India: Where US Importers Should Source Packaging in 2026",
   "description": "US procurement teams moving packaging off China have three serious alternatives. A practical comparison of Vietnam, Mexico and India on duty exposure, landed cost, lead time, MOQ and print capability — with a worked example and a 6-point selection checklist.",
   "publishedAt": "2026-07-27",
-  "updatedAt": "2026-07-27",
+  "updatedAt": "2026-12-31",
   "readingMin": 9,
   "author": "Jinhao Xinyuan Group editorial team",
   "category": "Sourcing comparison",
@@ -16,7 +16,7 @@
       "type": "callout",
       "variant": "stat",
       "title": "The 90-second version",
-      "body": "None of the three carries the China Section 301 tariff, so duty is rarely the deciding factor between them — landed cost, transit time and print capability are. Vietnam usually wins on premium print and rigid-box capability at container volumes. Mexico wins when speed matters more than unit price: 3–6 day trucking instead of 25–35 day ocean, at a higher per-unit cost. India competes hardest on labour-intensive work at large volumes but carries the longest and least predictable transit. Most US importers moving off China for retail-facing packaging land in Vietnam; the exception is short-cycle replenishment, where Mexico's proximity outweighs its price."
+      "body": "None of the three carries the 25% China Section 301 duty. Since July 2026 all three pay a smaller Section 301 duty (Vietnam 12.5%, India 10%, Mexico 10% unless the goods enter duty-free under USMCA), so duty is rarely the deciding factor between them — landed cost, transit time and print capability are. Vietnam usually wins on premium print and rigid-box capability at container volumes. Mexico wins when speed matters more than unit price: 3–6 day trucking instead of 25–35 day ocean, at a higher per-unit cost. India competes hardest on labour-intensive work at large volumes but carries the longest and least predictable transit. Most US importers moving off China for retail-facing packaging land in Vietnam; the exception is short-cycle replenishment, where Mexico's proximity outweighs its price."
     },
     {
       "type": "heading",
@@ -38,11 +38,11 @@
     },
     {
       "type": "text",
-      "text": "Section 301 is a China-specific measure. It does not apply to goods of Vietnamese, Mexican or Indian origin, so all three sit outside the 7.5–25% additional duty that applies to most Chinese-origin paper packaging. That is the single biggest reason any of them appear on your shortlist."
+      "text": "The older Section 301 lists are China-specific, so goods of Vietnamese, Mexican or Indian origin sit outside the 7.5–25% additional duty that applies to most Chinese-origin paper packaging. A second Section 301 action took effect on 24 July 2026: 12.5% on products of Vietnam and China and 10% on products of India and Mexico, with Mexican goods that enter duty-free under USMCA exempt (91 FR 47318). The remaining gap with China is the biggest reason any of the three appear on your shortlist."
     },
     {
       "type": "text",
-      "text": "Base (MFN) duty on most paper and paperboard packaging entering the US under HTS heading 4819 is low — frequently free — so for many packaging lines the duty difference between these three origins is small or nil. Mexico can additionally qualify for USMCA preferential treatment where the origin rules are met. The practical implication: stop optimising the duty line and start optimising landed cost and lead time. Confirm your specific HTS classification and current rates with your customs broker before you model anything — rates and trade measures change, and classification is product-specific."
+      "text": "Base (MFN) duty on most paper and paperboard packaging entering the US under HTS heading 4819 is low — frequently free — so for many packaging lines the duty difference between these three origins is small. Mexico can additionally qualify for USMCA preferential treatment where the origin rules are met. The practical implication: stop optimising the duty line and start optimising landed cost and lead time. Confirm your specific HTS classification and current rates with your customs broker before you model anything — rates and trade measures change, and classification is product-specific."
     },
     {
       "type": "table",
@@ -54,10 +54,10 @@
       ],
       "rows": [
         [
-          "Section 301 exposure",
-          "None",
-          "None",
-          "None"
+          "Section 301 duty (since July 2026)",
+          "12.5%",
+          "10%, none under USMCA",
+          "10%"
         ],
         [
           "Preferential programme",
@@ -118,11 +118,11 @@
           "$0.41"
         ],
         [
-          "Section 301 additive",
-          "+7.5–25%",
-          "none",
-          "none",
-          "none"
+          "Section 301 duties",
+          "+20–37.5%",
+          "+12.5%",
+          "none under USMCA (else +10%)",
+          "+10%"
         ],
         [
           "Freight + inland per unit",
@@ -133,10 +133,10 @@
         ],
         [
           "Indicative landed unit",
-          "$0.52–$0.59",
-          "$0.50",
+          "$0.56–$0.64",
+          "$0.56",
           "$0.58",
-          "$0.48"
+          "$0.52"
         ],
         [
           "Order-to-dock",
@@ -228,7 +228,7 @@
   "faqs": [
     {
       "q": "Do Vietnam, Mexico or India pay the Section 301 tariff on packaging?",
-      "a": "No. Section 301 is a China-specific trade measure and applies to goods of Chinese origin, so packaging of Vietnamese, Mexican or Indian origin is outside it. Base MFN duty on most paper packaging under HTS heading 4819 entering the US is low and frequently free, and Mexican-origin goods may additionally qualify for USMCA preferential treatment where the origin rules are met. Always confirm your specific HTS classification and current rates with your customs broker before modelling landed cost."
+      "a": "They do not pay the 7.5–25% China lists. Since 24 July 2026 they do pay a separate Section 301 duty: 12.5% on products of Vietnam and 10% on products of India and Mexico, except Mexican goods that enter duty-free under USMCA. Products of China pay 12.5% as well, on top of the China lists. Base MFN duty on most paper packaging under HTS heading 4819 entering the US is low and frequently free, and Mexican-origin goods may additionally qualify for USMCA preferential treatment where the origin rules are met. Always confirm your specific HTS classification and current rates with your customs broker before modelling landed cost."
     },
     {
       "q": "Which origin is cheapest overall for printed packaging?",

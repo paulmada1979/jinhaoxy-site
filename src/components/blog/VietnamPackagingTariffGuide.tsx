@@ -16,7 +16,7 @@ import {
 } from "lucide-react";
 
 const PUBLISHED_AT = "2026-05-04";
-const UPDATED_AT = "2026-05-04";
+const UPDATED_AT = "2026-12-31";
 const READING_MIN = 11;
 const AUTHOR = "Jinhao Xinyuan Group editorial team";
 
@@ -38,7 +38,7 @@ export const articleMeta = {
 const FAQS = [
   {
     q: "Are packaging imports from Vietnam subject to US Section 301 tariffs?",
-    a: "No. Section 301 tariffs (typically 7.5–25% on covered HTS codes) apply to goods of Chinese origin under HTS Chapter 48 (paper/paperboard) and Chapter 39 (plastic packaging). Goods substantially transformed and originating in Vietnam fall outside Section 301 entirely. They still incur the standard MFN duty (often 0–5% for paperboard packaging), so the all-in landed cost typically drops 20–30% versus comparable Chinese sourcing.",
+    a: "Yes, since 24 July 2026, but at a lower total than China. Products of Vietnam pay an additional 12.5% Section 301 duty under the forced-labor action (91 FR 47318), and paper packaging is not on the exemption list. Products of China pay the same 12.5% on top of the older China lists (7.5–25% on covered HTS codes under Chapters 48 and 39). Goods substantially transformed and originating in Vietnam stay outside those China lists. Confirm the current rate with your customs broker.",
   },
   {
     q: "What's the typical lead time difference between Vietnam and China packaging?",
@@ -156,7 +156,7 @@ export default function VietnamPackagingTariffGuide() {
             </span>
           </div>
           <h1 className="text-3xl md:text-5xl font-bold mb-4 leading-tight tracking-tight">
-            {articleMeta.title}
+            Vietnam Packaging Manufacturers: The US Tariff Guide (2026)
           </h1>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-gray-300">
             <span>{AUTHOR}</span>
@@ -181,7 +181,10 @@ export default function VietnamPackagingTariffGuide() {
               </h2>
               <p className="text-gray-700 leading-relaxed mb-3">
                 US Section 301 tariffs add 7.5–25% to packaging imported from
-                China. Vietnam is exempt. For a buyer importing $500K of folding
+                China. Vietnam is outside those China lists, but it is not
+                tariff-free: since 24 July 2026 products of Vietnam pay an
+                additional 12.5% Section 301 duty, and products of China pay
+                that same 12.5% on top. For a buyer importing $500K of folding
                 cartons annually, sourcing from a Vietnamese exporter
                 with comparable certifications saves <strong>$25,000–$75,000
                 per year</strong> in landed cost — without compromising print
@@ -219,8 +222,8 @@ export default function VietnamPackagingTariffGuide() {
             Not because Vietnamese factories are cheaper at the gate (they
             often aren&apos;t — labor and converted board can run 5–10% above
             comparable Guangdong pricing) but because the all-in landed cost,
-            once tariffs and clearance fees are stacked, comes in 20–30% under
-            the Chinese equivalent.
+            once tariffs and clearance fees are stacked, comes in below the
+            Chinese equivalent (about 12% in the example below).
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
             The companies switching aren&apos;t small. They&apos;re mid-market
@@ -284,6 +287,13 @@ export default function VietnamPackagingTariffGuide() {
                     Not applicable
                   </td>
                 </tr>
+                <tr className="border-t border-gray-200">
+                  <td className="px-4 py-3">
+                    <strong>Section 301 forced-labor duty (since July 2026)</strong>
+                  </td>
+                  <td className="px-4 py-3 text-right">+$0.13 (12.5%)</td>
+                  <td className="px-4 py-3 text-right">+$0.13 (12.5%)</td>
+                </tr>
                 <tr className="border-t border-gray-200 bg-gray-50">
                   <td className="px-4 py-3">Sea freight + clearance</td>
                   <td className="px-4 py-3 text-right">$0.08</td>
@@ -294,10 +304,10 @@ export default function VietnamPackagingTariffGuide() {
                     Landed cost per unit
                   </td>
                   <td className="px-4 py-3 text-right font-bold text-gray-900">
-                    $1.33
+                    $1.46
                   </td>
                   <td className="px-4 py-3 text-right font-bold text-gray-900">
-                    $1.15
+                    $1.28
                   </td>
                 </tr>
                 <tr className="border-t border-gray-200 bg-orange-50">
@@ -306,7 +316,7 @@ export default function VietnamPackagingTariffGuide() {
                   </td>
                   <td className="px-4 py-3 text-right" />
                   <td className="px-4 py-3 text-right font-bold text-orange-700">
-                    $0.18 (13.5%)
+                    $0.18 (12%)
                   </td>
                 </tr>
               </tbody>
@@ -317,21 +327,6 @@ export default function VietnamPackagingTariffGuide() {
             specific 301 list applicability, and the FOB delta at your volume.
             Run the math against your own 12-month buy.
           </p>
-
-          <figure className="my-10 rounded-2xl overflow-hidden bg-gray-100 not-prose">
-            <Image
-              src="/blog/vietnam-tariff-cost-comparison.png"
-              alt="Two parallel cardboard packaging production lines side by side: the left labeled FROM CHINA with a +25% TARIFF stamp on the shipping documents, the right labeled FROM VIETNAM with a TARIFF-FREE stamp"
-              width={1200}
-              height={800}
-              className="w-full h-auto"
-              sizes="(max-width: 1024px) 100vw, 800px"
-            />
-            <figcaption className="text-center text-xs text-gray-500 px-4 py-3 bg-white border-t border-gray-100">
-              Same product, same buyer, different country of origin: a +25%
-              Section 301 tariff is the entire difference.
-            </figcaption>
-          </figure>
 
           <p className="text-gray-700 leading-relaxed mb-4">
             For Chapter 39 plastics (PE/PP mailers, blister packs, plastic gift
@@ -673,7 +668,7 @@ export default function VietnamPackagingTariffGuide() {
               href={`${prefix}/contact-us/`}
               className="inline-flex items-center gap-2 px-6 py-3 bg-orange-500 hover:bg-orange-600 text-white rounded-md text-sm font-semibold transition-colors"
             >
-              Request a Tariff-Free Quote
+              Request a Landed-Cost Quote
               <ArrowRight size={14} />
             </Link>
           </div>

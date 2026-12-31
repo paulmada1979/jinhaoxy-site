@@ -274,9 +274,9 @@ export default function HomePage({ page }: { page: PageData }) {
 
             <div className="space-y-3 mb-8">
               {[
-                { icon: Recycle, label: "FSC®-certified materials, recyclable and responsibly sourced" },
-                { icon: Leaf, label: "Eco-friendly inks and water-based coatings" },
-                { icon: ShieldCheck, label: "Compliance with EU PPWR and North American EPR regulations" },
+                { icon: Recycle, label: t("home.qualityPoint1") },
+                { icon: Leaf, label: t("home.qualityPoint2") },
+                { icon: ShieldCheck, label: t("home.qualityPoint3") },
               ].map((item, i) => (
                 <div key={i} className="flex items-start gap-3">
                   <div className="w-9 h-9 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center shrink-0">
