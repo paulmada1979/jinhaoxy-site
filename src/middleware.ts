@@ -40,6 +40,7 @@ const ZH_SLUG_MAP: Record<string, string> = {
   "定制珠宝礼盒": "custom-jewelry-gift-boxes",
   "化妆品礼盒": "cosmetic-gift-boxes",
   "联系我们": "contact-us",
+  "越南礼品盒制造商": "vietnam-xinyuanjia",
   "按钮草稿": "", // dropped — was a draft on WP
 };
 
@@ -64,6 +65,15 @@ export default function middleware(req: NextRequest) {
       url.pathname = dest;
       return NextResponse.redirect(url, 308);
     }
+  }
+
+  // No page has a non-ASCII address. Next.js crashes (500) when it renders one,
+  // because it puts the slug in a response header: show the normal 404 instead.
+  if (/[^\x00-\x7F]/.test(decodedPath)) {
+    const locale = /^\/(vi|zh)\//.exec(decodedPath)?.[1] ?? "en";
+    const url = req.nextUrl.clone();
+    url.pathname = `/${locale}/page-not-found/`;
+    return NextResponse.rewrite(url);
   }
 
   return intlMiddleware(req);
