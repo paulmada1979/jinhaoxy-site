@@ -21,9 +21,9 @@ export const dynamicParams = false;
 /** Title and description per language; both used to be English everywhere. */
 const META: Record<string, { title: string; description: string }> = {
   en: {
-    title: `${SITE_NAME} — Premium Packaging Manufacturer`,
+    title: "FSC Certified Packaging Manufacturer in Vietnam & China",
     description:
-      "FSC® and ISO-certified packaging manufacturer. Corrugated boxes, folding cartons, rigid & gift boxes, labels and eco packaging. Vietnam & China factories.",
+      "FSC® and ISO 9001 certified. Corrugated, folding cartons, rigid gift boxes and labels from Bắc Ninh, Vietnam (30,000 m²) and Dongguan, China (20,000 m²).",
   },
   vi: {
     title: "Nhà sản xuất bao bì cao cấp tại Việt Nam | Jinhao",

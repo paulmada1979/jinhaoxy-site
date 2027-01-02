@@ -1,6 +1,10 @@
 {
   "slug": "stickers-labels",
   "title": "Stickers & Labels",
+  "seo": {
+    "title": "Custom Adhesive Labels & Stickers: Roll, Sheet, Die-Cut",
+    "description": "Custom adhesive labels and stickers on rolls, sheets or die-cut: offset, flexo and digital printing, GS1 barcodes, RFID, NFC and QR smart labels."
+  },
   "parent": 0,
   "menu_order": 0,
   "blocks": [

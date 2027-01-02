@@ -1,6 +1,10 @@
 {
   "slug": "consumer-packaging",
   "title": "Consumer Packaging",
+  "seo": {
+    "title": "Consumer Packaging: Folding Cartons & Food-Grade Boxes",
+    "description": "Folding cartons and food-grade packaging in your size, shape and finish: die-cutting, windowing, tamper-evident and child-resistant closures."
+  },
   "parent": 0,
   "menu_order": 0,
   "blocks": [

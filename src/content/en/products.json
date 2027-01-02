@@ -1,6 +1,10 @@
 {
   "slug": "products",
   "title": "Packaging Solutions",
+  "seo": {
+    "title": "Packaging Solutions Manufacturer in Vietnam & China",
+    "description": "Custom packaging from factories in Vietnam and China: corrugated boxes, folding cartons, rigid gift boxes, retail packaging, labels and manuals."
+  },
   "parent": 0,
   "menu_order": 0,
   "blocks": [

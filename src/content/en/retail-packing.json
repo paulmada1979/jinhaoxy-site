@@ -1,6 +1,10 @@
 {
   "slug": "retail-packing",
   "title": "Retail packaging",
+  "seo": {
+    "title": "Retail Packaging Manufacturer: Shelf Ready & Consumer Packs",
+    "description": "Retail packaging in two forms: shelf ready cartons for faster restocking, and offset-printed consumer packaging for stronger shelf presence."
+  },
   "parent": 0,
   "menu_order": 0,
   "blocks": [
